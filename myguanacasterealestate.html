@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Guanacaste Real Estate | Luxury Costa Rica Properties for Discerning Expats</title>
+  <meta name="description" content="Guanacaste's most trusted luxury real estate specialist for expats. Over 350 families relocated from USA, Canada & Europe. Free 2026 Market Report. Daniel Charla, 12+ years local expertise.">
+  <meta name="keywords" content="Guanacaste real estate, luxury Costa Rica property, expat homes Costa Rica, Tamarindo real estate, Nosara property, Flamingo real estate, buy house Costa Rica, luxury real estate agent Guanacaste">
+  <meta name="author" content="Daniel Charla – My Guanacaste Real Estate">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://myguanacasterealestate.com">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://myguanacasterealestate.com">
+  <meta property="og:title" content="My Guanacaste Real Estate | Luxury Properties for Discerning Expats">
+  <meta property="og:description" content="350+ expat families placed in their dream Guanacaste home. Bilingual. No pressure. No hidden fees. Start with a free 2026 Market Report.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&h=630&fit=crop">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="My Guanacaste Real Estate | Luxury Properties for Expats">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&h=630&fit=crop">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600;700&family=Italiana&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400;1,6..96,600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink:           '#06111A',
+            'ink-light':   '#0D1E2C',
+            ivory:         '#F7F3EC',
+            'ivory-warm':  '#EFE9DF',
+            champagne:     '#C9A96A',
+            'champ-light': '#DDBF82',
+            'champ-dark':  '#A07C40',
+            copper:        '#8B6914',
+            sage:          '#6B7C5C',
+          },
+          fontFamily: {
+            display:  ['Cormorant Garamond', 'Georgia', 'serif'],
+            bodoni:   ['Bodoni Moda', 'Georgia', 'serif'],
+            italiana: ['Italiana', 'serif'],
+            body:     ['Outfit', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --ink: #06111A;
+      --ink-l: #0D1E2C;
+      --ivory: #F7F3EC;
+      --ivory-w: #EFE9DF;
+      --champ: #C9A96A;
+      --champ-l: #DDBF82;
+      --champ-d: #A07C40;
+      --sage: #6B7C5C;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: var(--ivory);
+      color: var(--ink);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      opacity: 0;
+      animation: bodyIn 0.8s ease 0.15s forwards;
+    }
+    @keyframes bodyIn { to { opacity: 1; } }
+
+    /* ─── Scroll Progress ─────────────────────────── */
+    #progress {
+      position: fixed; top: 0; left: 0; z-index: 9999;
+      height: 2px; width: 0%;
+      background: linear-gradient(90deg, var(--champ-d), var(--champ-l));
+      pointer-events: none;
+    }
+
+    /* ─── Custom Cursor ───────────────────────────── */
+    #cur-dot, #cur-ring { position: fixed; pointer-events: none; z-index: 9998; top: 0; left: 0; transform: translate(-50%,-50%); }
+    #cur-dot { width: 7px; height: 7px; background: var(--champ); border-radius: 50%; transition: transform 0.06s; }
+    #cur-ring { width: 38px; height: 38px; border: 1.5px solid rgba(201,169,106,0.45); border-radius: 50%; transition: transform 0.18s ease, width 0.25s, height 0.25s, border-color 0.25s; }
+    body:has(a:hover) #cur-ring, body:has(button:hover) #cur-ring { width: 56px; height: 56px; border-color: rgba(201,169,106,0.8); }
+    @media (hover: none) { #cur-dot, #cur-ring { display: none; } * { cursor: auto !important; } }
+    * { cursor: none !important; }
+
+    /* ─── Scrollbar ───────────────────────────────── */
+    ::-webkit-scrollbar { width: 3px; }
+    ::-webkit-scrollbar-track { background: var(--ink); }
+    ::-webkit-scrollbar-thumb { background: var(--champ); }
+
+    /* ─── Reveal Animations ───────────────────────── */
+    .reveal       { opacity: 0; transform: translateY(36px); transition: opacity 1s cubic-bezier(0.16,1,0.3,1), transform 1s cubic-bezier(0.16,1,0.3,1); }
+    .reveal-l     { opacity: 0; transform: translateX(-36px); transition: opacity 1s cubic-bezier(0.16,1,0.3,1), transform 1s cubic-bezier(0.16,1,0.3,1); }
+    .reveal-r     { opacity: 0; transform: translateX(36px); transition: opacity 1s cubic-bezier(0.16,1,0.3,1), transform 1s cubic-bezier(0.16,1,0.3,1); }
+    .reveal.in, .reveal-l.in, .reveal-r.in { opacity: 1; transform: translate(0); }
+    .d1 { transition-delay: .1s; } .d2 { transition-delay: .2s; } .d3 { transition-delay: .3s; }
+    .d4 { transition-delay: .4s; } .d5 { transition-delay: .5s; } .d6 { transition-delay: .6s; }
+
+    /* ─── Typography helpers ──────────────────────── */
+    .champ-text { background: linear-gradient(135deg, var(--champ-d), var(--champ-l)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .display-serif { font-family: 'Cormorant Garamond', serif; }
+    .h1-hero { font-size: clamp(3.2rem, 9vw, 8.5rem); font-family: 'Cormorant Garamond', serif; font-weight: 300; line-height: 0.9; letter-spacing: -0.02em; }
+    .h2-section { font-size: clamp(2.4rem, 5.5vw, 5rem); font-family: 'Cormorant Garamond', serif; font-weight: 300; line-height: 1.05; letter-spacing: -0.01em; }
+    .eyebrow { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--champ); display: flex; align-items: center; gap: 10px; }
+    .eyebrow::before, .eyebrow::after { content: ''; display: block; width: 24px; height: 1px; background: var(--champ); opacity: 0.5; }
+    .body-lg { font-size: clamp(1rem, 2vw, 1.15rem); line-height: 1.75; font-weight: 300; }
+    .label-sm { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; }
+
+    /* ─── Section dividers ────────────────────────── */
+    .gold-rule { height: 1px; background: linear-gradient(90deg, transparent, var(--champ) 30%, var(--champ-l) 50%, var(--champ) 70%, transparent); opacity: 0.3; }
+    .gold-rule-solid { height: 1px; background: linear-gradient(90deg, transparent, rgba(201,169,106,0.5), var(--champ), rgba(201,169,106,0.5), transparent); }
+    .gold-accent { display: block; width: 36px; height: 1px; background: var(--champ); margin: 20px auto 0; }
+    .gold-accent-l { display: block; width: 36px; height: 1px; background: var(--champ); margin: 18px 0 0; }
+
+    /* ─── Texture overlays ────────────────────────── */
+    .texture-ivory {
+      background-color: var(--ivory);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' opacity='0.03'%3E%3Cpath d='M0 40 Q20 20 40 40 Q60 60 80 40' fill='none' stroke='%23C9A96A' stroke-width='0.5'/%3E%3Cpath d='M0 20 Q20 0 40 20 Q60 40 80 20' fill='none' stroke='%23C9A96A' stroke-width='0.5'/%3E%3Cpath d='M0 60 Q20 40 40 60 Q60 80 80 60' fill='none' stroke='%23C9A96A' stroke-width='0.5'/%3E%3C/svg%3E");
+    }
+    .texture-ink {
+      background-color: var(--ink);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M0 40 Q20 20 40 40 Q60 60 80 40' fill='none' stroke='%23C9A96A' stroke-width='0.3' opacity='0.06'/%3E%3Cpath d='M0 20 Q20 0 40 20 Q60 40 80 20' fill='none' stroke='%23C9A96A' stroke-width='0.3' opacity='0.04'/%3E%3Cpath d='M0 60 Q20 40 40 60 Q60 80 80 60' fill='none' stroke='%23C9A96A' stroke-width='0.3' opacity='0.05'/%3E%3C/svg%3E");
+    }
+
+    /* ─── Buttons ─────────────────────────────────── */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-family: 'Outfit', sans-serif; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      font-size: 0.72rem; padding: 14px 30px;
+      border-radius: 2px;
+      transition: all 0.3s cubic-bezier(0.16,1,0.3,1);
+      white-space: nowrap;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--champ-d) 0%, var(--champ) 40%, var(--champ-l) 65%, var(--champ-d) 100%);
+      background-size: 220% 100%;
+      color: #fff;
+      box-shadow: 0 4px 24px rgba(160,124,64,0.35);
+    }
+    .btn-gold:hover { background-position: right center; transform: translateY(-2px); box-shadow: 0 10px 40px rgba(160,124,64,0.5); }
+    .btn-outline-white {
+      border: 1.5px solid rgba(255,255,255,0.55);
+      color: #fff; background: transparent;
+    }
+    .btn-outline-white:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.85); transform: translateY(-1px); }
+    .btn-outline-ink {
+      border: 1.5px solid rgba(6,17,26,0.25);
+      color: var(--ink); background: transparent;
+    }
+    .btn-outline-ink:hover { background: var(--ink); color: var(--champ); transform: translateY(-1px); }
+    .btn-ink {
+      background: var(--ink); color: var(--champ);
+      border: 1px solid rgba(201,169,106,0.2);
+    }
+    .btn-ink:hover { background: var(--ink-l); transform: translateY(-1px); box-shadow: 0 6px 24px rgba(6,17,26,0.3); }
+    .btn-wa {
+      background: #25D366; color: #fff;
+    }
+    .btn-wa:hover { background: #1ebe5d; transform: translateY(-1px); box-shadow: 0 6px 24px rgba(37,211,102,0.35); }
+
+    /* ─── HERO ────────────────────────────────────── */
+    .hero-wrap {
+      position: relative; min-height: 100svh;
+      display: flex; flex-direction: column;
+      overflow: hidden;
+    }
+    .hero-img {
+      position: absolute; inset: 0;
+      background-image:
+        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=85');
+      background-size: cover; background-position: center 30%;
+      transform: scale(1.04);
+      animation: heroZoom 12s ease-in-out infinite alternate;
+    }
+    @keyframes heroZoom { 0% { transform: scale(1.04) translateX(0); } 100% { transform: scale(1.08) translateX(-1%); } }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(170deg,
+        rgba(6,17,26,0.82) 0%,
+        rgba(6,17,26,0.45) 40%,
+        rgba(6,17,26,0.65) 75%,
+        rgba(6,17,26,0.92) 100%);
+    }
+    .hero-content { position: relative; z-index: 2; flex: 1; display: flex; align-items: center; }
+    .hero-bottom { position: relative; z-index: 2; }
+
+    /* ─── Horizontal Marquee ──────────────────────── */
+    .marquee-track {
+      display: flex; gap: 60px; align-items: center;
+      animation: marqueeScroll 28s linear infinite;
+      white-space: nowrap; width: max-content;
+    }
+    @keyframes marqueeScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .marquee-wrap { overflow: hidden; }
+    .marquee-wrap:hover .marquee-track { animation-play-state: paused; }
+
+    /* ─── Stats bar ───────────────────────────────── */
+    .stat-bar { background: rgba(6,17,26,0.72); backdrop-filter: blur(20px); border-top: 1px solid rgba(201,169,106,0.18); }
+
+    /* ─── Navbar ──────────────────────────────────── */
+    #nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      transition: all 0.4s ease;
+      padding: 22px 48px;
+    }
+    #nav.scrolled {
+      background: rgba(247,243,236,0.97);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 1px 0 rgba(201,169,106,0.12), 0 4px 32px rgba(6,17,26,0.07);
+      padding: 14px 48px;
+    }
+    #nav.scrolled .nav-link { color: var(--ink) !important; }
+    #nav.scrolled .nav-link:hover { color: var(--champ) !important; }
+    #nav.scrolled .logo-name { color: var(--ink) !important; }
+    @media (max-width: 768px) { #nav { padding: 18px 20px; } #nav.scrolled { padding: 12px 20px; } }
+    .nav-link {
+      font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+      color: rgba(255,255,255,0.82); transition: color 0.2s;
+      position: relative;
+    }
+    .nav-link::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 1px; background: var(--champ); transition: width 0.3s ease; }
+    .nav-link:hover::after { width: 100%; }
+    .nav-link:hover { color: var(--champ-l) !important; }
+
+    /* ─── Property Cards ──────────────────────────── */
+    .prop-card { transition: transform 0.5s cubic-bezier(0.16,1,0.3,1), box-shadow 0.5s ease; background: white; }
+    .prop-card:hover { transform: translateY(-10px); box-shadow: 0 40px 80px rgba(6,17,26,0.18), 0 0 0 1px rgba(201,169,106,0.1); }
+    .prop-img-wrap { overflow: hidden; }
+    .prop-img { transition: transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+    .prop-card:hover .prop-img { transform: scale(1.07); }
+    .prop-badge { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; padding: 5px 11px; border-radius: 1px; }
+
+    /* ─── Area Cards ──────────────────────────────── */
+    .area-card { position: relative; overflow: hidden; display: block; }
+    .area-card img { transition: transform 0.7s cubic-bezier(0.16,1,0.3,1); display: block; width: 100%; height: 100%; object-fit: cover; }
+    .area-card:hover img { transform: scale(1.09); }
+    .area-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(6,17,26,0.88) 0%, rgba(6,17,26,0.3) 50%, transparent 100%); transition: opacity 0.4s; }
+    .area-card:hover .area-overlay { opacity: 0.75; }
+    .area-text { position: absolute; bottom: 0; left: 0; right: 0; padding: 18px; z-index: 2; }
+
+    /* ─── Process steps ───────────────────────────── */
+    .step-number { font-family: 'Cormorant Garamond', serif; font-size: 4.5rem; font-weight: 300; color: rgba(201,169,106,0.18); line-height: 1; }
+    .step-line { width: 1px; background: linear-gradient(to bottom, transparent, rgba(201,169,106,0.3), transparent); flex-shrink: 0; }
+
+    /* ─── Accordion (FAQ) ─────────────────────────── */
+    .faq-item { border-top: 1px solid rgba(6,17,26,0.08); }
+    .faq-item:last-child { border-bottom: 1px solid rgba(6,17,26,0.08); }
+    .faq-q { width: 100%; text-align: left; padding: 20px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; background: none; border: none; }
+    .faq-q:hover .faq-q-text { color: var(--champ); }
+    .faq-q-text { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 500; color: var(--ink); transition: color 0.2s; }
+    .faq-icon { width: 20px; height: 20px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(201,169,106,0.4); border-radius: 50%; transition: transform 0.3s, background 0.3s; }
+    .faq-icon svg { width: 10px; height: 10px; stroke: var(--champ); stroke-width: 2; transition: transform 0.3s; }
+    .faq-item.open .faq-icon { background: var(--champ); transform: rotate(45deg); }
+    .faq-item.open .faq-icon svg { stroke: white; }
+    .faq-body { overflow: hidden; max-height: 0; transition: max-height 0.4s ease; }
+    .faq-body-inner { padding: 0 0 20px; color: rgba(6,17,26,0.6); font-size: 0.92rem; line-height: 1.75; }
+    .faq-item.open .faq-body { max-height: 300px; }
+
+    /* ─── Form inputs ─────────────────────────────── */
+    .inp {
+      width: 100%; font-family: 'Outfit', sans-serif; font-size: 0.88rem;
+      background: rgba(255,255,255,0.96); color: var(--ink);
+      border: 1px solid rgba(201,169,106,0.2);
+      border-radius: 2px; padding: 12px 14px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .inp:focus { outline: none; border-color: var(--champ); box-shadow: 0 0 0 3px rgba(201,169,106,0.1); }
+    .inp::placeholder { color: #bbb; font-size: 0.82rem; }
+    .inp-label { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; display: block; margin-bottom: 6px; }
+    .inp-dark { background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.9); border-color: rgba(201,169,106,0.15); }
+    .inp-dark::placeholder { color: rgba(255,255,255,0.3); }
+    .inp-dark:focus { border-color: var(--champ); box-shadow: 0 0 0 3px rgba(201,169,106,0.08); }
+
+    /* ─── Investment card ─────────────────────────── */
+    .roi-card { border-top: 2px solid var(--champ); padding: 28px; background: white; }
+    .roi-number { font-family: 'Cormorant Garamond', serif; font-size: 3rem; font-weight: 300; color: var(--ink); line-height: 1; }
+    .roi-sup { font-size: 1.2rem; color: var(--champ); }
+
+    /* ─── Testimonial ─────────────────────────────── */
+    .quote-giant { font-family: 'Cormorant Garamond', serif; font-size: 12rem; line-height: 0.6; color: rgba(201,169,106,0.1); user-select: none; pointer-events: none; position: absolute; top: 0; left: -10px; }
+    .testi-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.25rem, 3vw, 1.8rem); font-weight: 300; line-height: 1.55; color: var(--ink); }
+
+    /* ─── WA Float ────────────────────────────────── */
+    .wa-wrap { position: fixed; bottom: 28px; right: 28px; z-index: 200; }
+    .wa-btn {
+      width: 56px; height: 56px; background: #25D366; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.4);
+      animation: waBob 3.5s ease-in-out infinite;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .wa-btn:hover { transform: scale(1.1); box-shadow: 0 10px 32px rgba(37,211,102,0.55); }
+    .wa-pulse-ring {
+      position: absolute; inset: 0; border-radius: 50%;
+      background: #25D366; opacity: 0.22;
+      animation: waPulse 2.2s ease-out infinite;
+    }
+    .wa-tip {
+      position: absolute; right: calc(100% + 12px); top: 50%;
+      transform: translateY(-50%);
+      background: var(--ink); color: var(--champ-l);
+      font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em;
+      padding: 8px 14px; border-radius: 2px; white-space: nowrap;
+      border: 1px solid rgba(201,169,106,0.2);
+      opacity: 0; pointer-events: none; transition: opacity 0.2s;
+    }
+    .wa-wrap:hover .wa-tip { opacity: 1; }
+    @keyframes waBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+    @keyframes waPulse { 0% { transform: scale(1); opacity: 0.22; } 100% { transform: scale(1.8); opacity: 0; } }
+
+    /* ─── Mobile menu ─────────────────────────────── */
+    #mmenu { max-height: 0; opacity: 0; overflow: hidden; transition: max-height 0.4s ease, opacity 0.3s ease; }
+    #mmenu.open { max-height: 540px; opacity: 1; }
+    .lang-btn { font-size: 0.65rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; padding: 6px 14px; border-radius: 1px; transition: all 0.2s; }
+    .lang-btn.active { background: var(--champ); color: white; }
+
+    /* ─── Scroll indicator ────────────────────────── */
+    .scroll-mouse { width: 24px; height: 38px; border: 1.5px solid rgba(255,255,255,0.35); border-radius: 12px; display: flex; justify-content: center; padding-top: 6px; }
+    .scroll-ball { width: 3px; height: 7px; background: var(--champ); border-radius: 2px; animation: scrollBall 2s ease-in-out infinite; }
+    @keyframes scrollBall { 0%,100% { transform: translateY(0); opacity: 1; } 75% { transform: translateY(14px); opacity: 0; } }
+
+    /* ─── Photo strip ─────────────────────────────── */
+    .photo-strip { display: flex; gap: 4px; overflow: hidden; }
+    .photo-strip img { flex: 1; min-width: 0; height: 280px; object-fit: cover; transition: flex 0.5s ease; filter: saturate(0.8) brightness(0.9); }
+    .photo-strip img:hover { flex: 2.5; filter: saturate(1) brightness(1); }
+
+    /* ─── Section number bg ───────────────────────── */
+    .bg-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(10rem, 22vw, 20rem);
+      font-weight: 300;
+      position: absolute; line-height: 1;
+      user-select: none; pointer-events: none;
+      letter-spacing: -0.04em;
+      opacity: 0.03;
+    }
+
+    /* ─── Animated counter ────────────────────────── */
+    .big-num { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 6vw, 4.5rem); font-weight: 300; color: var(--champ); line-height: 1; }
+  </style>
+</head>
+
+<body class="texture-ivory">
+<div id="progress"></div>
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<!-- ════════ NAV ════════ -->
+<nav id="nav">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3 flex-shrink-0">
+      <div class="w-9 h-9 flex items-center justify-center flex-shrink-0"
+           style="background: linear-gradient(135deg,#A07C40,#C9A96A,#DDBF82); clip-path: polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);">
+        <span class="font-italiana text-white text-lg leading-none">M</span>
+      </div>
+      <div>
+        <div class="logo-name font-italiana text-white text-lg leading-tight tracking-wide transition-colors duration-300">My Guanacaste</div>
+        <div style="font-size:0.6rem; letter-spacing:0.28em; text-transform:uppercase; color:var(--champ-l); opacity:0.75;">Real Estate</div>
+      </div>
+    </a>
+
+    <div class="hidden lg:flex items-center gap-7">
+      <a href="#why" class="nav-link" data-en="Why Guanacaste" data-es="Por Qué Guanacaste">Why Guanacaste</a>
+      <a href="#properties" class="nav-link" data-en="Properties" data-es="Propiedades">Properties</a>
+      <a href="#areas" class="nav-link" data-en="Areas" data-es="Zonas">Areas</a>
+      <a href="#daniel" class="nav-link" data-en="About Daniel" data-es="Sobre Daniel">About Daniel</a>
+      <a href="#testimonials" class="nav-link" data-en="Testimonials" data-es="Testimonios">Testimonials</a>
+    </div>
+
+    <div class="hidden lg:flex items-center gap-4">
+      <div class="flex p-0.5 gap-0.5" style="background:rgba(255,255,255,0.1); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,0.18); border-radius:2px;">
+        <button onclick="setLang('en')" id="ben" class="lang-btn active text-white">EN</button>
+        <button onclick="setLang('es')" id="bes" class="lang-btn text-white">ES</button>
+      </div>
+      <a href="#wa-phone" class="nav-link hidden xl:flex items-center gap-2 text-white/60 hover:text-white text-xs">
+        <svg class="w-3 h-3 fill-current opacity-60" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        +506 8886 7358
+      </a>
+      <a href="#contact" class="btn btn-gold" data-en="Free Consultation" data-es="Consulta Gratis">Free Consultation</a>
+    </div>
+
+    <button onclick="toggleMenu()" class="lg:hidden text-white p-2 -mr-2">
+      <svg id="ic-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7h16M4 12h12M4 17h16"/></svg>
+      <svg id="ic-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <div id="mmenu" class="lg:hidden mt-3 border-t" style="background:rgba(6,17,26,0.97); backdrop-filter:blur(16px); border-color:rgba(201,169,106,0.15);">
+    <div class="px-6 py-5 flex flex-col">
+      <a href="#why"         onclick="closeMenu()" class="nav-link text-white/75 py-3.5 border-b border-white/08 block" data-en="Why Guanacaste" data-es="Por Qué Guanacaste">Why Guanacaste</a>
+      <a href="#properties"  onclick="closeMenu()" class="nav-link text-white/75 py-3.5 border-b border-white/08 block" data-en="Properties" data-es="Propiedades">Properties</a>
+      <a href="#areas"       onclick="closeMenu()" class="nav-link text-white/75 py-3.5 border-b border-white/08 block" data-en="Areas" data-es="Zonas">Areas</a>
+      <a href="#daniel"      onclick="closeMenu()" class="nav-link text-white/75 py-3.5 border-b border-white/08 block" data-en="About Daniel" data-es="Sobre Daniel">About Daniel</a>
+      <a href="#testimonials" onclick="closeMenu()" class="nav-link text-white/75 py-3.5 border-b border-white/08 block" data-en="Testimonials" data-es="Testimonios">Testimonials</a>
+      <div class="flex gap-2 mt-5 mb-4">
+        <button onclick="setLang('en')" id="benm" class="lang-btn active text-white flex-1 text-center">EN</button>
+        <button onclick="setLang('es')" id="besm" class="lang-btn text-white flex-1 text-center" style="background:rgba(255,255,255,0.12);">ES</button>
+      </div>
+      <a href="#contact" onclick="closeMenu()" class="btn btn-gold text-center" data-en="Free Consultation" data-es="Consulta Gratis">Free Consultation</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ════════ HERO ════════ -->
+<section class="hero-wrap">
+  <div class="hero-img"></div>
+  <div class="hero-overlay"></div>
+
+  <!-- Floating elements -->
+  <div class="absolute inset-0 z-1 pointer-events-none overflow-hidden">
+    <div class="absolute" style="top:15%; right:8%; width:1px; height:120px; background:linear-gradient(to bottom, transparent, rgba(201,169,106,0.3), transparent);"></div>
+    <div class="absolute" style="top:60%; left:5%; width:60px; height:1px; background:linear-gradient(to right, transparent, rgba(201,169,106,0.25), transparent);"></div>
+    <div class="absolute" style="bottom:30%; right:12%; width:40px; height:40px; border:1px solid rgba(201,169,106,0.15); border-radius:50%;"></div>
+  </div>
+
+  <div class="hero-content px-6 md:px-12 xl:px-20">
+    <div class="max-w-7xl mx-auto w-full">
+      <div class="grid lg:grid-cols-[1fr_440px] xl:grid-cols-[1fr_480px] gap-10 xl:gap-16 items-start pt-24 pb-8">
+
+        <!-- Left copy -->
+        <div class="text-white">
+          <div class="reveal mb-10">
+            <div class="eyebrow text-champagne" style="color:var(--champ-l);">
+              <span style="font-size:0.65rem; font-weight:700; letter-spacing:0.25em; text-transform:uppercase; color:var(--champ-l); display:flex; align-items:center; gap:10px;">
+                <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+                <span data-en="Costa Rica's Most Trusted Expat Agent" data-es="El Agente de Expats Más Confiable de Costa Rica">Costa Rica's Most Trusted Expat Agent</span>
+                <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+              </span>
+            </div>
+          </div>
+
+          <h1 class="h1-hero reveal d1 mb-8">
+            <span class="block" data-en="The Coast" data-es="La Costa">The Coast</span>
+            <span class="block champ-text" style="-webkit-text-fill-color: transparent; background: linear-gradient(135deg, #A07C40, #DDBF82, #C9A96A); -webkit-background-clip:text; background-clip:text;" data-en="Doesn't Wait." data-es="No Espera.">Doesn't Wait.</span>
+            <span class="block" style="font-size: 0.55em; font-weight:300; letter-spacing:0.01em; margin-top: 0.2em; color: rgba(255,255,255,0.72);" data-en="Neither Should You." data-es="Ni Tú Tampoco.">Neither Should You.</span>
+          </h1>
+
+          <p class="body-lg reveal d2 mb-4" style="color:rgba(255,255,255,0.68); max-width:520px;"
+             data-en="Most expats spend 18 months researching Guanacaste before they move. Daniel's clients are swimming in their pool in 60 days."
+             data-es="La mayoría de los expats pasan 18 meses investigando Guanacaste. Los clientes de Daniel ya están en su piscina en 60 días.">
+            Most expats spend 18 months researching Guanacaste before they move. Daniel's clients are swimming in their pool in 60 days.
+          </p>
+
+          <p class="reveal d3 mb-10" style="font-size:0.85rem; color:rgba(255,255,255,0.42); font-style:italic; font-family:'Cormorant Garamond',serif; font-size:1.05rem;"
+             data-en="Bilingual. Honest. No pressure. No hidden fees. 12 years on the ground."
+             data-es="Bilingüe. Honesto. Sin presión. Sin costos ocultos. 12 años en el terreno.">
+            Bilingual. Honest. No pressure. No hidden fees. 12 years on the ground.
+          </p>
+
+          <div class="flex flex-wrap gap-4 reveal d4 lg:hidden">
+            <a href="#contact" class="btn btn-gold" data-en="📥 Get Free Market Report" data-es="📥 Reporte Gratis">📥 Get Free Market Report</a>
+            <a href="https://wa.me/50688867358" target="_blank" class="btn btn-outline-white">💬 WhatsApp</a>
+          </div>
+
+          <div class="hidden lg:flex items-center gap-5 reveal d5 mt-14">
+            <div class="scroll-mouse"><div class="scroll-ball"></div></div>
+            <span style="font-size:0.62rem; letter-spacing:0.25em; text-transform:uppercase; color:rgba(255,255,255,0.3);" data-en="Discover Below" data-es="Descubrir">Discover Below</span>
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div id="hero-form-wrap" class="reveal d2" style="background:rgba(247,243,236,0.97); backdrop-filter:blur(20px); border:1px solid rgba(201,169,106,0.18); border-radius:3px; padding: 32px 28px; box-shadow: 0 32px 80px rgba(6,17,26,0.35);">
+          <div class="text-center mb-6">
+            <div class="inline-flex items-center gap-2 mb-4 px-4 py-1.5"
+                 style="background:rgba(201,169,106,0.1); border:1px solid rgba(201,169,106,0.25); border-radius:1px;">
+              <span style="font-size:0.62rem; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:var(--champ);"
+                    data-en="🎁 FREE 2026 MARKET REPORT" data-es="🎁 REPORTE 2026 GRATIS">🎁 FREE 2026 MARKET REPORT</span>
+            </div>
+            <h2 class="display-serif" style="font-size:1.6rem; font-weight:500; color:var(--ink); line-height:1.2;"
+                data-en="Find Your Ideal Property" data-es="Encuentra Tu Propiedad Ideal">Find Your Ideal Property</h2>
+            <p style="font-size:0.82rem; color:rgba(6,17,26,0.5); margin-top:6px;"
+               data-en="Matched to your lifestyle, budget & timeline" data-es="Adaptado a tu estilo de vida y presupuesto">Matched to your lifestyle, budget & timeline</p>
+          </div>
+
+          <form id="form-hero" onsubmit="submitForm(event,'hero')" style="display:flex; flex-direction:column; gap:10px;">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+              <div>
+                <label class="inp-label" style="color:rgba(6,17,26,0.45);" data-en="First Name *" data-es="Nombre *">First Name *</label>
+                <input type="text" name="first_name" required class="inp" placeholder="John" data-en-placeholder="John" data-es-placeholder="Juan">
+              </div>
+              <div>
+                <label class="inp-label" style="color:rgba(6,17,26,0.45);" data-en="Last Name *" data-es="Apellido *">Last Name *</label>
+                <input type="text" name="last_name" required class="inp" placeholder="Smith">
+              </div>
+            </div>
+            <div>
+              <label class="inp-label" style="color:rgba(6,17,26,0.45);">Email *</label>
+              <input type="email" name="email" required class="inp" placeholder="john@email.com">
+            </div>
+            <div>
+              <label class="inp-label" style="color:rgba(6,17,26,0.45);" data-en="WhatsApp (optional)" data-es="WhatsApp (opcional)">WhatsApp (optional)</label>
+              <input type="tel" name="whatsapp" class="inp" placeholder="+1 (555) 000-0000">
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+              <div>
+                <label class="inp-label" style="color:rgba(6,17,26,0.45);" data-en="Budget" data-es="Presupuesto">Budget</label>
+                <select name="budget" class="inp">
+                  <option value="">Any budget</option>
+                  <option value="u200">Under $200K</option>
+                  <option value="200-400">$200K – $400K</option>
+                  <option value="400-700">$400K – $700K</option>
+                  <option value="700-1m">$700K – $1M</option>
+                  <option value="1m+">$1M+</option>
+                </select>
+              </div>
+              <div>
+                <label class="inp-label" style="color:rgba(6,17,26,0.45);" data-en="Area" data-es="Zona">Area</label>
+                <select name="area" class="inp">
+                  <option value="">Any area</option>
+                  <option value="tamarindo">Tamarindo</option>
+                  <option value="nosara">Nosara</option>
+                  <option value="flamingo">Flamingo</option>
+                  <option value="potrero">Potrero</option>
+                  <option value="coco">Playas del Coco</option>
+                  <option value="liberia">Liberia</option>
+                  <option value="other">Not sure yet</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-gold w-full mt-1" style="justify-content:center;"
+                    data-en="📥 Download Free 2026 Report" data-es="📥 Descargar Reporte 2026">
+              📥 Download Free 2026 Report
+            </button>
+            <p style="text-align:center; font-size:0.68rem; color:rgba(6,17,26,0.35); margin-top:4px;"
+               data-en="🔒 Private. No spam. Daniel replies in &lt;24h." data-es="🔒 Privado. Sin spam. Daniel responde en &lt;24h.">
+              🔒 Private. No spam. Daniel replies in &lt;24h.</p>
+          </form>
+          <div id="succ-hero" class="hidden text-center py-4">
+            <div style="font-size:2.5rem; margin-bottom:12px;">🎉</div>
+            <h3 class="display-serif" style="font-size:1.4rem; color:var(--ink); margin-bottom:8px;" data-en="You're In!" data-es="¡Listo!">You're In!</h3>
+            <p style="font-size:0.85rem; color:rgba(6,17,26,0.55); margin-bottom:16px;" data-en="Report incoming. Daniel will reach out within 24h." data-es="Reporte en camino. Daniel te contactará en 24h.">Report incoming. Daniel will reach out within 24h.</p>
+            <a href="https://wa.me/50688867358" target="_blank" class="btn btn-gold" data-en="💬 Chat with Daniel" data-es="💬 Habla con Daniel">💬 Chat with Daniel</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats strip -->
+  <div class="hero-bottom stat-bar">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 xl:px-20">
+      <div class="flex flex-wrap justify-around md:justify-between py-5 gap-4">
+        <div class="text-center flex-1 min-w-0">
+          <div class="big-num">12+</div>
+          <div class="label-sm mt-1.5" style="color:rgba(255,255,255,0.35);" data-en="Years of Expertise" data-es="Años de Experiencia">Years of Expertise</div>
+        </div>
+        <div class="hidden md:block" style="width:1px; background:rgba(201,169,106,0.15); margin: 6px 0;"></div>
+        <div class="text-center flex-1 min-w-0">
+          <div class="big-num">350+</div>
+          <div class="label-sm mt-1.5" style="color:rgba(255,255,255,0.35);" data-en="Families Relocated" data-es="Familias Reubicadas">Families Relocated</div>
+        </div>
+        <div class="hidden md:block" style="width:1px; background:rgba(201,169,106,0.15); margin: 6px 0;"></div>
+        <div class="text-center flex-1 min-w-0">
+          <div class="big-num">15+</div>
+          <div class="label-sm mt-1.5" style="color:rgba(255,255,255,0.35);" data-en="Coastal Areas Covered" data-es="Zonas Costeras">Coastal Areas Covered</div>
+        </div>
+        <div class="hidden md:block" style="width:1px; background:rgba(201,169,106,0.15); margin: 6px 0;"></div>
+        <div class="text-center flex-1 min-w-0">
+          <div class="big-num">$200M+</div>
+          <div class="label-sm mt-1.5" style="color:rgba(255,255,255,0.35);" data-en="In Closed Transactions" data-es="En Transacciones">In Closed Transactions</div>
+        </div>
+        <div class="hidden lg:block" style="width:1px; background:rgba(201,169,106,0.15); margin: 6px 0;"></div>
+        <div class="text-center flex-1 min-w-0">
+          <div class="big-num">5.0</div>
+          <div class="label-sm mt-1.5" style="color:rgba(255,255,255,0.35);" data-en="Google Rating" data-es="Calificación Google">★ Google Rating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ MARQUEE TRUST BAR ════════ -->
+<div class="py-5" style="background:var(--ink); border-top:1px solid rgba(201,169,106,0.12); border-bottom:1px solid rgba(201,169,106,0.12);">
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">Forbes</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">CNBC</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">International Living</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">Expat.com</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">Condé Nast Traveller</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">The Telegraph</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">Architectural Digest</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <!-- Duplicate for seamless loop -->
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">Forbes</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">CNBC</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">International Living</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">Expat.com</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">Condé Nast Traveller</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">The Telegraph</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+      <span class="font-italiana text-xl" style="color:rgba(255,255,255,0.18);">Architectural Digest</span>
+      <span style="color:rgba(201,169,106,0.25); font-size:0.5rem;">◆</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- ════════ WHY GUANACASTE ════════ -->
+<section id="why" class="relative overflow-hidden py-24 md:py-36 texture-ivory">
+  <div class="bg-num" style="right: -4rem; top: -3rem; color: var(--ink);">01</div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-12 xl:px-20">
+
+    <!-- Header -->
+    <div class="grid lg:grid-cols-2 gap-12 items-end mb-20">
+      <div class="reveal">
+        <div class="eyebrow mb-5" data-en="The Investment Case" data-es="El Argumento de Inversión">
+          <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+          The Investment Case
+          <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+        </div>
+        <h2 class="h2-section" style="color:var(--ink);">
+          <span data-en="Why Smart Money" data-es="Por Qué el Dinero Inteligente">Why Smart Money</span><br>
+          <em class="italic champ-text" style="background:linear-gradient(135deg,#A07C40,#DDBF82); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;"
+              data-en="Is Moving to Guanacaste" data-es="Se Mueve a Guanacaste">Is Moving to Guanacaste</em>
+        </h2>
+        <span class="gold-accent-l"></span>
+      </div>
+      <div class="reveal d2">
+        <p class="body-lg" style="color:rgba(6,17,26,0.58);"
+           data-en="Guanacaste isn't just a retirement dream — it's one of the most compelling real estate markets in the Western Hemisphere. Here's the thesis that's driving thousands of North Americans and Europeans to act now."
+           data-es="Guanacaste no es solo un sueño de retiro — es uno de los mercados inmobiliarios más atractivos del hemisferio occidental. Este es el argumento que impulsa a miles de norteamericanos y europeos a actuar ahora.">
+          Guanacaste isn't just a retirement dream — it's one of the most compelling real estate markets in the Western Hemisphere. Here's the thesis that's driving thousands of North Americans and Europeans to act now.
+        </p>
+      </div>
+    </div>
+
+    <!-- 6 numbered editorial benefit rows -->
+    <div style="border-top: 1px solid rgba(6,17,26,0.07);">
+
+      <div class="grid md:grid-cols-[120px_1fr_1fr] gap-8 items-start py-10 reveal" style="border-bottom:1px solid rgba(6,17,26,0.07);">
+        <div class="step-number">01</div>
+        <div>
+          <h3 class="display-serif" style="font-size:1.5rem; font-weight:500; color:var(--ink); margin-bottom:8px;"
+              data-en="Property Appreciation: 8–15% Per Year" data-es="Apreciación del 8–15% Anual">Property Appreciation: 8–15% Per Year</h3>
+          <p style="font-size:0.88rem; color:rgba(6,17,26,0.55); line-height:1.75;"
+             data-en="Prime coastal Guanacaste has outperformed every major North American real estate market for five consecutive years. Properties bought in Tamarindo in 2018 have more than doubled in value."
+             data-es="La costa prime de Guanacaste ha superado a todos los grandes mercados inmobiliarios de América del Norte por cinco años consecutivos. Propiedades compradas en Tamarindo en 2018 han más que duplicado su valor.">
+            Prime coastal Guanacaste has outperformed every major North American real estate market for five consecutive years. Properties bought in Tamarindo in 2018 have more than doubled in value.
+          </p>
+        </div>
+        <div class="hidden md:flex flex-col items-end">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:3.5rem; font-weight:300; color:var(--champ); line-height:1;">15%</div>
+          <div style="font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(6,17,26,0.35); margin-top:4px;" data-en="Avg. Annual Appreciation" data-es="Apreciación Anual Prom.">Avg. Annual Appreciation</div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-[120px_1fr_1fr] gap-8 items-start py-10 reveal" style="border-bottom:1px solid rgba(6,17,26,0.07);">
+        <div class="step-number">02</div>
+        <div>
+          <h3 class="display-serif" style="font-size:1.5rem; font-weight:500; color:var(--ink); margin-bottom:8px;"
+              data-en="Vacation Rental Yields of 10–18%" data-es="Rendimientos de Alquiler del 10–18%">Vacation Rental Yields of 10–18%</h3>
+          <p style="font-size:0.88rem; color:rgba(6,17,26,0.55); line-height:1.75;"
+             data-en="High-season occupancy rates above 85% in Tamarindo and Nosara mean your property earns while you travel. Many clients offset 100% of ownership costs within year two."
+             data-es="Las tasas de ocupación en temporada alta superiores al 85% en Tamarindo y Nosara significan que tu propiedad genera ingresos mientras viajas. Muchos clientes compensan el 100% de los costos de propiedad en el segundo año.">
+            High-season occupancy rates above 85% in Tamarindo and Nosara mean your property earns while you travel. Many clients offset 100% of ownership costs within year two.
+          </p>
+        </div>
+        <div class="hidden md:flex flex-col items-end">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:3.5rem; font-weight:300; color:var(--champ); line-height:1;">18%</div>
+          <div style="font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(6,17,26,0.35); margin-top:4px;" data-en="Peak Rental Yield" data-es="Rendimiento Máximo de Alquiler">Peak Rental Yield</div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-[120px_1fr_1fr] gap-8 items-start py-10 reveal" style="border-bottom:1px solid rgba(6,17,26,0.07);">
+        <div class="step-number">03</div>
+        <div>
+          <h3 class="display-serif" style="font-size:1.5rem; font-weight:500; color:var(--ink); margin-bottom:8px;"
+              data-en="Equal Property Rights for Foreigners" data-es="Derechos de Propiedad Iguales para Extranjeros">Equal Property Rights for Foreigners</h3>
+          <p style="font-size:0.88rem; color:rgba(6,17,26,0.55); line-height:1.75;"
+             data-en="Costa Rica's constitution gives foreigners identical property rights to citizens — no joint ventures, no restrictions, no maximum ownership percentages. Your title is yours, period."
+             data-es="La constitución de Costa Rica otorga a los extranjeros los mismos derechos de propiedad que a los ciudadanos. Sin sociedades obligatorias, sin restricciones, sin porcentajes máximos de propiedad.">
+            Costa Rica's constitution gives foreigners identical property rights to citizens — no joint ventures, no restrictions, no maximum ownership percentages. Your title is yours, period.
+          </p>
+        </div>
+        <div class="hidden md:flex flex-col items-end">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:3.5rem; font-weight:300; color:var(--champ); line-height:1;">100%</div>
+          <div style="font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(6,17,26,0.35); margin-top:4px;" data-en="Foreign Ownership Rights" data-es="Derechos de Propiedad Extranjera">Foreign Ownership Rights</div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-[120px_1fr_1fr] gap-8 items-start py-10 reveal" style="border-bottom:1px solid rgba(6,17,26,0.07);">
+        <div class="step-number">04</div>
+        <div>
+          <h3 class="display-serif" style="font-size:1.5rem; font-weight:500; color:var(--ink); margin-bottom:8px;"
+              data-en="3–5 Hours from Any US / Canadian City" data-es="3–5 Horas de Cualquier Ciudad de EE.UU. o Canadá">3–5 Hours from Any US / Canadian City</h3>
+          <p style="font-size:0.88rem; color:rgba(6,17,26,0.55); line-height:1.75;"
+             data-en="Liberia International Airport receives direct flights from Miami, Houston, Dallas, Toronto, New York, Los Angeles, and Chicago — no layovers, no long-haul fatigue."
+             data-es="El Aeropuerto Internacional de Liberia recibe vuelos directos desde Miami, Houston, Dallas, Toronto, Nueva York, Los Ángeles y Chicago, sin escalas.">
+            Liberia International Airport receives direct flights from Miami, Houston, Dallas, Toronto, New York, Los Angeles, and Chicago — no layovers, no long-haul fatigue.
+          </p>
+        </div>
+        <div class="hidden md:flex flex-col items-end">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:3.5rem; font-weight:300; color:var(--champ); line-height:1;">3h</div>
+          <div style="font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(6,17,26,0.35); margin-top:4px;" data-en="From Miami (Direct)" data-es="Desde Miami (Directo)">From Miami (Direct)</div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-[120px_1fr_1fr] gap-8 items-start py-10 reveal" style="border-bottom:1px solid rgba(6,17,26,0.07);">
+        <div class="step-number">05</div>
+        <div>
+          <h3 class="display-serif" style="font-size:1.5rem; font-weight:500; color:var(--ink); margin-bottom:8px;"
+              data-en="300+ Sunny Days — Costa Rica's Driest Region" data-es="300+ Días Soleados — La Región Más Seca de Costa Rica">300+ Sunny Days — Costa Rica's Driest Region</h3>
+          <p style="font-size:0.88rem; color:rgba(6,17,26,0.55); line-height:1.75;"
+             data-en="The Guanacaste dry corridor offers the most consistently sunny climate in Central America — ideal for outdoor living, wellness routines, and maximising short-term rental income year-round."
+             data-es="El corredor seco de Guanacaste ofrece el clima más consistentemente soleado de Centroamérica, ideal para vida al aire libre, rutinas de bienestar y maximizar ingresos de alquiler todo el año.">
+            The Guanacaste dry corridor offers the most consistently sunny climate in Central America — ideal for outdoor living, wellness routines, and maximising short-term rental income year-round.
+          </p>
+        </div>
+        <div class="hidden md:flex flex-col items-end">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:3.5rem; font-weight:300; color:var(--champ); line-height:1;">300+</div>
+          <div style="font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(6,17,26,0.35); margin-top:4px;" data-en="Sunny Days Per Year" data-es="Días Soleados al Año">Sunny Days Per Year</div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-[120px_1fr_1fr] gap-8 items-start py-10 reveal">
+        <div class="step-number">06</div>
+        <div>
+          <h3 class="display-serif" style="font-size:1.5rem; font-weight:500; color:var(--ink); margin-bottom:8px;"
+              data-en="World-Class Quality of Life at Fraction of the Cost" data-es="Calidad de Vida de Clase Mundial a Fracción del Costo">World-Class Quality of Life at Fraction of the Cost</h3>
+          <p style="font-size:0.88rem; color:rgba(6,17,26,0.55); line-height:1.75;"
+             data-en="A full-time housekeeper, private chef days, and world-class surf, yoga, and wildlife — all within a budget that would barely cover rent in San Francisco. Costa Rica is ranked one of the world's top 5 happiest countries."
+             data-es="Empleada de tiempo completo, días de chef privado, surf, yoga y fauna silvestre de clase mundial, todo dentro de un presupuesto que apenas cubriría el alquiler en San Francisco.">
+            A full-time housekeeper, private chef days, and world-class surf, yoga, and wildlife — all within a budget that would barely cover rent in San Francisco. Costa Rica is ranked one of the world's top 5 happiest countries.
+          </p>
+        </div>
+        <div class="hidden md:flex flex-col items-end">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:3.5rem; font-weight:300; color:var(--champ); line-height:1;">#1</div>
+          <div style="font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(6,17,26,0.35); margin-top:4px;" data-en="Happiest Country in Americas" data-es="País Más Feliz de las Américas">Happiest Country in Americas</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════ PHOTO STRIP ════════ -->
+<div class="photo-strip" style="height:300px; gap:3px;">
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=75" alt="Guanacaste beach" loading="lazy">
+  <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=600&q=75" alt="Luxury villa" loading="lazy">
+  <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=600&q=75" alt="Nosara sunset" loading="lazy">
+  <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=600&q=75" alt="Pacific coast" loading="lazy">
+  <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=600&q=75" alt="Mountains" loading="lazy">
+</div>
+
+
+<!-- ════════ BUYER JOURNEY ════════ -->
+<section class="texture-ink py-24 md:py-32 relative overflow-hidden">
+  <div class="gold-rule-solid absolute top-0 left-0 right-0"></div>
+  <div class="gold-rule-solid absolute bottom-0 left-0 right-0"></div>
+  <div class="bg-num" style="left:-3rem; bottom:-3rem; color:#fff;">02</div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-12 xl:px-20 relative z-10">
+    <div class="text-center mb-16 reveal">
+      <div class="eyebrow justify-center mb-5" style="color:var(--champ);">
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+        <span data-en="The Daniel Difference" data-es="La Diferencia Daniel">The Daniel Difference</span>
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+      </div>
+      <h2 class="h2-section" style="color:white;" data-en="Your Path from Curious to Keys-in-Hand" data-es="Tu Camino de Curioso a Llaves en Mano">Your Path from <em class="italic" style="color:var(--champ-l);">Curious</em> to Keys-in-Hand</h2>
+      <span class="gold-accent"></span>
+      <p class="body-lg mt-8 mx-auto" style="color:rgba(255,255,255,0.45); max-width:560px;"
+         data-en="Most buyers make this far more complicated than it needs to be. Daniel's clients follow a clear, stress-free three-step process — from first conversation to closing day."
+         data-es="La mayoría de los compradores complican esto más de lo necesario. Los clientes de Daniel siguen un proceso claro y sin estrés de tres pasos, desde la primera conversación hasta el día del cierre.">
+        Most buyers make this far more complicated than it needs to be. Daniel's clients follow a clear, stress-free three-step process — from first conversation to closing day.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-0 relative">
+      <!-- Connecting line desktop -->
+      <div class="hidden md:block absolute top-10 left-1/6 right-1/6" style="height:1px; background:linear-gradient(90deg, transparent, rgba(201,169,106,0.3), rgba(201,169,106,0.3), transparent); top:52px; left:calc(16.7% + 48px); right:calc(16.7% + 48px);"></div>
+
+      <div class="reveal d1 text-center px-8 py-6">
+        <div style="width:64px; height:64px; border:1px solid rgba(201,169,106,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 24px; background:rgba(201,169,106,0.06);">
+          <span class="display-serif" style="font-size:1.5rem; color:var(--champ); font-weight:300;">1</span>
+        </div>
+        <h3 class="display-serif mb-3" style="font-size:1.35rem; color:white; font-weight:500;"
+            data-en="Discovery Call" data-es="Llamada de Descubrimiento">Discovery Call</h3>
+        <p style="font-size:0.84rem; color:rgba(255,255,255,0.45); line-height:1.75;"
+           data-en="A relaxed 30-minute conversation where Daniel learns your vision, budget, and timeline. No sales pitch. No commitment. Just clarity."
+           data-es="Una conversación relajada de 30 minutos donde Daniel aprende tu visión, presupuesto y cronograma. Sin argumento de ventas. Sin compromiso. Solo claridad.">
+          A relaxed 30-minute conversation where Daniel learns your vision, budget, and timeline. No sales pitch. No commitment. Just clarity.
+        </p>
+        <div style="margin-top:20px; padding-top:20px; border-top:1px solid rgba(201,169,106,0.12);">
+          <div style="font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); opacity:0.7;" data-en="Typical timeline: Day 1" data-es="Tiempo típico: Día 1">Typical timeline: Day 1</div>
+        </div>
+      </div>
+
+      <div class="reveal d2 text-center px-8 py-6 border-x" style="border-color:rgba(201,169,106,0.1);">
+        <div style="width:64px; height:64px; border:1px solid rgba(201,169,106,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 24px; background:rgba(201,169,106,0.06);">
+          <span class="display-serif" style="font-size:1.5rem; color:var(--champ); font-weight:300;">2</span>
+        </div>
+        <h3 class="display-serif mb-3" style="font-size:1.35rem; color:white; font-weight:500;"
+            data-en="Curated Property Tour" data-es="Tour de Propiedades Curado">Curated Property Tour</h3>
+        <p style="font-size:0.84rem; color:rgba(255,255,255,0.45); line-height:1.75;"
+           data-en="Daniel hand-selects 8–12 properties that match your exact brief. Virtual first, then in-person if you choose. No wasted viewings, no time wasted on mismatches."
+           data-es="Daniel selecciona a mano 8–12 propiedades que coinciden exactamente con tu perfil. Virtual primero, luego en persona si lo deseas. Sin visitas perdidas.">
+          Daniel hand-selects 8–12 properties that match your exact brief. Virtual first, then in-person if you choose. No wasted viewings, no time wasted on mismatches.
+        </p>
+        <div style="margin-top:20px; padding-top:20px; border-top:1px solid rgba(201,169,106,0.12);">
+          <div style="font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); opacity:0.7;" data-en="Typical timeline: Weeks 1–3" data-es="Tiempo típico: Semanas 1–3">Typical timeline: Weeks 1–3</div>
+        </div>
+      </div>
+
+      <div class="reveal d3 text-center px-8 py-6">
+        <div style="width:64px; height:64px; border:1px solid rgba(201,169,106,0.3); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 24px; background:rgba(201,169,106,0.06);">
+          <span class="display-serif" style="font-size:1.5rem; color:var(--champ); font-weight:300;">3</span>
+        </div>
+        <h3 class="display-serif mb-3" style="font-size:1.35rem; color:white; font-weight:500;"
+            data-en="Closing & Beyond" data-es="Cierre y Más Allá">Closing & Beyond</h3>
+        <p style="font-size:0.84rem; color:rgba(255,255,255,0.45); line-height:1.75;"
+           data-en="Offer, due diligence, legal team coordination, title transfer. Daniel coordinates every step — including connecting you with vetted property managers if you choose to rent."
+           data-es="Oferta, debida diligencia, coordinación del equipo legal, transferencia de título. Daniel coordina cada paso, incluyendo gestores de propiedades verificados si decides rentar.">
+          Offer, due diligence, legal team coordination, title transfer. Daniel coordinates every step — including connecting you with vetted property managers if you choose to rent.
+        </p>
+        <div style="margin-top:20px; padding-top:20px; border-top:1px solid rgba(201,169,106,0.12);">
+          <div style="font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); opacity:0.7;" data-en="Typical timeline: 30–90 days" data-es="Tiempo típico: 30–90 días">Typical timeline: 30–90 days</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-14 reveal">
+      <a href="#contact" class="btn btn-gold" data-en="Start Step One — It's Free" data-es="Iniciar el Paso Uno — Es Gratis">Start Step One — It's Free</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════ FEATURED PROPERTIES ════════ -->
+<section id="properties" class="relative overflow-hidden py-24 md:py-36 texture-ivory">
+  <div class="bg-num" style="right:-3rem; top:-2rem; color:var(--ink);">03</div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-12 xl:px-20">
+
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
+      <div class="reveal">
+        <div class="eyebrow mb-5">
+          <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+          <span data-en="Handpicked for Discerning Buyers" data-es="Seleccionadas para Compradores Exigentes">Handpicked for Discerning Buyers</span>
+          <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+        </div>
+        <h2 class="h2-section" style="color:var(--ink);"
+            data-en="Featured Properties" data-es="Propiedades Destacadas">Featured Properties</h2>
+        <span class="gold-accent-l"></span>
+      </div>
+      <div class="reveal d2">
+        <p style="font-size:0.85rem; color:rgba(6,17,26,0.5); max-width:340px; line-height:1.7;"
+           data-en="A curated selection from 200+ active listings. Request the full portfolio to see every available property across all 15+ areas."
+           data-es="Una selección curada de 200+ propiedades activas. Solicita el portafolio completo para ver todas las propiedades disponibles en las 15+ zonas.">
+          A curated selection from 200+ active listings. Request the full portfolio to see every available property across all 15+ areas.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- Property 1 — Hero card (large) -->
+      <div class="prop-card md:col-span-2 reveal d1" style="border-radius:3px;">
+        <div class="prop-img-wrap" style="height:360px; border-radius:3px 3px 0 0;">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80"
+               alt="Beachfront Villa Tamarindo" class="prop-img w-full h-full object-cover" loading="lazy">
+        </div>
+        <div style="padding:24px 28px; border:1px solid rgba(6,17,26,0.06); border-top:none; border-radius:0 0 3px 3px;">
+          <div class="flex items-start justify-between gap-4 mb-3">
+            <div>
+              <div class="flex items-center gap-2 mb-2">
+                <span class="prop-badge" style="background:var(--champ); color:white;" data-en="New Listing" data-es="Nueva Propiedad">New Listing</span>
+                <span class="prop-badge" style="background:rgba(6,17,26,0.06); color:rgba(6,17,26,0.6);">🏄 Tamarindo</span>
+              </div>
+              <h3 class="display-serif" style="font-size:1.5rem; font-weight:500; color:var(--ink);" data-en="Beachfront Villa — Tamarindo" data-es="Villa Frente al Mar — Tamarindo">Beachfront Villa — Tamarindo</h3>
+              <p style="font-size:0.78rem; color:rgba(6,17,26,0.4); margin-top:4px; letter-spacing:0.05em;" data-en="3 BD · 3 BA · 450 m² · Full Ocean View · Private Pool" data-es="3 Hab · 3 Baños · 450 m² · Vista Total al Mar · Piscina Privada">3 BD · 3 BA · 450 m² · Full Ocean View · Private Pool</p>
+            </div>
+            <div style="text-align:right; flex-shrink:0;">
+              <div class="display-serif" style="font-size:1.8rem; font-weight:300; color:var(--ink); line-height:1;">$685,000</div>
+              <div style="font-size:0.65rem; color:var(--champ); letter-spacing:0.15em; text-transform:uppercase; margin-top:2px;" data-en="USD · Freehold Title" data-es="USD · Título Libre">USD · Freehold Title</div>
+            </div>
+          </div>
+          <div class="flex gap-3 mt-5">
+            <a href="#contact" class="btn btn-ink" data-en="Request Private Showing" data-es="Solicitar Vista Privada">Request Private Showing</a>
+            <a href="#contact" class="btn btn-outline-ink" data-en="Download Brochure" data-es="Descargar Brochure">Download Brochure</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Properties 2 & 3 — stacked -->
+      <div class="flex flex-col gap-6">
+
+        <div class="prop-card reveal d2 flex-1" style="border-radius:3px;">
+          <div class="prop-img-wrap" style="height:200px; border-radius:3px 3px 0 0;">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=600&q=80"
+                 alt="Jungle View Home Nosara" class="prop-img w-full h-full object-cover" loading="lazy">
+          </div>
+          <div style="padding:18px 20px; border:1px solid rgba(6,17,26,0.06); border-top:none; border-radius:0 0 3px 3px;">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="prop-badge" style="background:var(--sage); color:white;" data-en="Best Value" data-es="Mejor Precio">Best Value</span>
+              <span class="prop-badge" style="background:rgba(6,17,26,0.06); color:rgba(6,17,26,0.6);">🧘 Nosara</span>
+            </div>
+            <h3 class="display-serif" style="font-size:1.2rem; font-weight:500; color:var(--ink);" data-en="Jungle View Home — Nosara" data-es="Casa Vista Jungla — Nosara">Jungle View Home — Nosara</h3>
+            <p style="font-size:0.73rem; color:rgba(6,17,26,0.4); margin-top:3px;" data-en="4 BD · 4 BA · 380 m² · Walk to Surf" data-es="4 Hab · 4 Baños · 380 m² · Caminando al Surf">4 BD · 4 BA · 380 m² · Walk to Surf</p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="display-serif" style="font-size:1.4rem; font-weight:300; color:var(--ink);">$425,000</div>
+              <a href="#contact" class="btn btn-ink" style="padding:8px 16px; font-size:0.65rem;" data-en="View Details" data-es="Ver Detalles">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="prop-card reveal d3 flex-1" style="border-radius:3px;">
+          <div class="prop-img-wrap" style="height:200px; border-radius:3px 3px 0 0;">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80"
+                 alt="Oceanfront Condo Flamingo" class="prop-img w-full h-full object-cover" loading="lazy">
+          </div>
+          <div style="padding:18px 20px; border:1px solid rgba(6,17,26,0.06); border-top:none; border-radius:0 0 3px 3px;">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="prop-badge" style="background:var(--champ-d); color:white;" data-en="Hot Deal" data-es="Oferta Especial">Hot Deal</span>
+              <span class="prop-badge" style="background:rgba(6,17,26,0.06); color:rgba(6,17,26,0.6);">🌅 Flamingo</span>
+            </div>
+            <h3 class="display-serif" style="font-size:1.2rem; font-weight:500; color:var(--ink);" data-en="Oceanfront Condo — Flamingo" data-es="Condo Frente al Mar — Flamingo">Oceanfront Condo — Flamingo</h3>
+            <p style="font-size:0.73rem; color:rgba(6,17,26,0.4); margin-top:3px;" data-en="2 BD · 2 BA · 180 m² · Pool · Marina" data-es="2 Hab · 2 Baños · 180 m² · Piscina · Marina">2 BD · 2 BA · 180 m² · Pool · Marina</p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="display-serif" style="font-size:1.4rem; font-weight:300; color:var(--ink);">$299,000</div>
+              <a href="#contact" class="btn btn-ink" style="padding:8px 16px; font-size:0.65rem;" data-en="View Details" data-es="Ver Detalles">View Details</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="text-center mt-12 reveal">
+      <p style="font-size:0.82rem; color:rgba(6,17,26,0.45); margin-bottom:20px;" data-en="200+ properties across 15+ areas. New listings every week." data-es="200+ propiedades en 15+ zonas. Nuevos listados cada semana.">200+ properties across 15+ areas. New listings every week.</p>
+      <a href="#contact" class="btn btn-gold" data-en="🏡 Request Full Portfolio" data-es="🏡 Solicitar Portafolio Completo">🏡 Request Full Portfolio</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════ AREAS ════════ -->
+<section id="areas" class="py-24 md:py-32" style="background:var(--ivory-warm);">
+  <div class="max-w-7xl mx-auto px-6 md:px-12 xl:px-20">
+    <div class="text-center mb-14 reveal">
+      <div class="eyebrow justify-center mb-5">
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+        <span data-en="15+ Coastal Destinations" data-es="15+ Destinos Costeros">15+ Coastal Destinations</span>
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+      </div>
+      <h2 class="h2-section" style="color:var(--ink);" data-en="Areas We Serve" data-es="Zonas que Cubrimos">Areas We Serve</h2>
+      <span class="gold-accent"></span>
+    </div>
+
+    <!-- Magazine-style grid -->
+    <div style="display:grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 280px 280px; gap:4px;" class="reveal hidden lg:grid">
+      <!-- Large left card -->
+      <div class="area-card row-span-2" style="height:100%;">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="Tamarindo" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+        <div class="area-overlay"></div>
+        <div class="area-text">
+          <h3 class="display-serif" style="font-size:2rem; color:white; font-weight:400; margin-bottom:4px;">Tamarindo</h3>
+          <p style="font-size:0.72rem; color:rgba(255,255,255,0.6); letter-spacing:0.12em; text-transform:uppercase;" data-en="Surf · Nightlife · Expat Hub" data-es="Surf · Vida Nocturna · Hub Expat">Surf · Nightlife · Expat Hub</p>
+          <a href="#contact" style="display:inline-block; margin-top:12px; font-size:0.62rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ-l); border-bottom:1px solid rgba(201,169,106,0.4); padding-bottom:2px;" data-en="Explore →" data-es="Explorar →">Explore →</a>
+        </div>
+      </div>
+      <!-- Top middle -->
+      <div class="area-card">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=500&q=75" alt="Nosara" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+        <div class="area-overlay"></div>
+        <div class="area-text">
+          <h3 class="display-serif" style="font-size:1.3rem; color:white; font-weight:400; margin-bottom:2px;">Nosara</h3>
+          <p style="font-size:0.65rem; color:rgba(255,255,255,0.55); letter-spacing:0.1em; text-transform:uppercase;" data-en="Yoga · Wellness · Nature" data-es="Yoga · Bienestar · Naturaleza">Yoga · Wellness · Nature</p>
+        </div>
+      </div>
+      <!-- Top right -->
+      <div class="area-card">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=500&q=75" alt="Flamingo" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+        <div class="area-overlay"></div>
+        <div class="area-text">
+          <h3 class="display-serif" style="font-size:1.3rem; color:white; font-weight:400; margin-bottom:2px;">Playa Flamingo</h3>
+          <p style="font-size:0.65rem; color:rgba(255,255,255,0.55); letter-spacing:0.1em; text-transform:uppercase;" data-en="Luxury · Marina · White Sand" data-es="Lujo · Marina · Arena Blanca">Luxury · Marina · White Sand</p>
+        </div>
+      </div>
+      <!-- Bottom middle -->
+      <div class="area-card">
+        <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=500&q=75" alt="Playas del Coco" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+        <div class="area-overlay"></div>
+        <div class="area-text">
+          <h3 class="display-serif" style="font-size:1.3rem; color:white; font-weight:400; margin-bottom:2px;">Playas del Coco</h3>
+          <p style="font-size:0.65rem; color:rgba(255,255,255,0.55); letter-spacing:0.1em; text-transform:uppercase;" data-en="Diving · Fishing · Value" data-es="Buceo · Pesca · Valor">Diving · Fishing · Value</p>
+        </div>
+      </div>
+      <!-- Bottom right — CTA -->
+      <a href="#contact" class="area-card" style="background:var(--champ-d); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:24px;">
+        <div class="display-serif" style="font-size:3rem; font-weight:300; color:rgba(255,255,255,0.35); line-height:1;">+11</div>
+        <div class="display-serif" style="font-size:1.3rem; font-weight:400; color:white; margin-top:4px;" data-en="More Areas" data-es="Más Zonas">More Areas</div>
+        <p style="font-size:0.7rem; color:rgba(255,255,255,0.55); margin-top:6px; line-height:1.6;" data-en="Potrero · Playa Grande · Liberia · Sámara · Junquillal & more" data-es="Potrero · Playa Grande · Liberia · Sámara · Junquillal y más">Potrero · Playa Grande · Liberia<br>Sámara · Junquillal & more</p>
+        <div style="margin-top:16px; padding-top:16px; border-top:1px solid rgba(255,255,255,0.2); font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:rgba(255,255,255,0.7);" data-en="Ask Daniel →" data-es="Pregúntale a Daniel →">Ask Daniel →</div>
+      </a>
+    </div>
+
+    <!-- Mobile: simple grid -->
+    <div class="lg:hidden grid grid-cols-2 gap-3">
+      <a href="#contact" class="area-card" style="height:180px; border-radius:2px;">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=75" alt="Tamarindo" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+        <div class="area-overlay"></div>
+        <div class="area-text"><h3 class="display-serif" style="font-size:1.1rem; color:white;">Tamarindo</h3></div>
+      </a>
+      <a href="#contact" class="area-card" style="height:180px; border-radius:2px;">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=400&q=75" alt="Nosara" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+        <div class="area-overlay"></div>
+        <div class="area-text"><h3 class="display-serif" style="font-size:1.1rem; color:white;">Nosara</h3></div>
+      </a>
+      <a href="#contact" class="area-card" style="height:180px; border-radius:2px;">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=400&q=75" alt="Flamingo" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+        <div class="area-overlay"></div>
+        <div class="area-text"><h3 class="display-serif" style="font-size:1.1rem; color:white;">Flamingo</h3></div>
+      </a>
+      <a href="#contact" class="area-card" style="height:180px; background:var(--champ-d); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; border-radius:2px;">
+        <div class="display-serif" style="font-size:2rem; font-weight:300; color:rgba(255,255,255,0.4);">+12</div>
+        <div style="font-size:0.75rem; color:white; font-weight:500; margin-top:4px;" data-en="More Areas" data-es="Más Zonas">More Areas</div>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ════════ ABOUT DANIEL ════════ -->
+<section id="daniel" class="texture-ink py-24 md:py-36 relative overflow-hidden">
+  <div class="gold-rule-solid absolute top-0 left-0 right-0"></div>
+  <div class="bg-num section-number-light" style="right:-3rem; bottom:-2rem; color:#fff; opacity:0.03;">04</div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-12 xl:px-20 relative z-10">
+    <div class="grid lg:grid-cols-2 gap-16 xl:gap-24 items-start">
+
+      <!-- Photo column -->
+      <div class="reveal-l">
+        <div class="relative">
+          <div style="overflow:hidden; border-radius:2px; position:relative; height:600px;">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=85"
+                 alt="Daniel Charla – Guanacaste Real Estate Specialist"
+                 style="width:100%; height:100%; object-fit:cover; object-position:top;" loading="lazy">
+            <div style="position:absolute; inset:0; background:linear-gradient(to bottom, transparent 55%, rgba(6,17,26,0.7) 100%);"></div>
+            <div style="position:absolute; bottom:0; left:0; right:0; padding:28px;">
+              <div class="display-serif" style="font-size:1.1rem; font-style:italic; color:rgba(255,255,255,0.75); font-weight:300; line-height:1.55;">
+                "I didn't come to Guanacaste to sell real estate. I came because I fell in love with this coast. Helping people find their place here — that's the privilege."
+              </div>
+              <div style="font-size:0.62rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--champ); margin-top:12px;">— Daniel Charla</div>
+            </div>
+          </div>
+
+          <!-- Floating badge -->
+          <div style="position:absolute; top:-18px; right:-18px; background:white; padding:18px 20px; border-radius:2px; box-shadow:0 20px 60px rgba(6,17,26,0.25); border:1px solid rgba(201,169,106,0.15);" class="hidden md:block">
+            <div class="flex items-center gap-3">
+              <div style="width:44px; height:44px; background:linear-gradient(135deg,#A07C40,#DDBF82); display:flex; align-items:center; justify-content:center; border-radius:1px;">
+                <span class="display-serif" style="font-size:1.1rem; color:white; font-weight:500;">12</span>
+              </div>
+              <div>
+                <div style="font-size:0.6rem; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:rgba(6,17,26,0.45);">Years of</div>
+                <div class="display-serif" style="font-size:0.95rem; font-weight:500; color:var(--ink); line-height:1.2;">Local Expertise</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google rating badge -->
+          <div style="position:absolute; bottom:-18px; left:-18px; background:var(--ink); padding:14px 18px; border-radius:2px; border:1px solid rgba(201,169,106,0.2);" class="hidden md:block">
+            <div style="font-size:0.6rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:rgba(255,255,255,0.35); margin-bottom:6px;">Google Reviews</div>
+            <div style="display:flex; align-items:center; gap:8px;">
+              <div style="color:var(--champ); font-size:0.85rem; letter-spacing:1px;">★★★★★</div>
+              <div style="font-family:'Cormorant Garamond',serif; font-size:1.2rem; color:white; font-weight:300;">5.0</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bio column -->
+      <div class="reveal-r">
+        <div class="eyebrow mb-6" style="color:var(--champ);">
+          <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+          <span data-en="Your Inside Man on the Coast" data-es="Tu Hombre de Confianza en la Costa">Your Inside Man on the Coast</span>
+          <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+        </div>
+
+        <h2 class="h2-section" style="color:white; margin-bottom:24px;"
+            data-en="Meet Daniel — 12 Years. 350+ Families. Zero Hidden Fees." data-es="Conoce a Daniel — 12 Años. 350+ Familias. Cero Costos Ocultos.">
+          Meet Daniel —<br>12 Years. 350+ Families.<br><em class="italic" style="color:var(--champ-l);">Zero Hidden Fees.</em>
+        </h2>
+
+        <div style="width:36px; height:1px; background:var(--champ); margin-bottom:28px;"></div>
+
+        <p class="body-lg mb-5" style="color:rgba(255,255,255,0.62);"
+           data-en="I moved to Guanacaste in 2012 — not as a tourist, not as a speculator, but because I knew this was where I was meant to be. I've watched this coast transform, I know which streets flood, which views last, and which listings are actually worth your time."
+           data-es="Me mudé a Guanacaste en 2012 — no como turista, no como especulador, sino porque supe que aquí era donde debía estar. He visto esta costa transformarse, sé qué calles se inundan, qué vistas duran y qué propiedades realmente valen tu tiempo.">
+          I moved to Guanacaste in 2012 — not as a tourist, not as a speculator, but because I knew this was where I was meant to be. I've watched this coast transform, I know which streets flood, which views last, and which listings are actually worth your time.
+        </p>
+        <p style="font-size:0.92rem; line-height:1.8; color:rgba(255,255,255,0.48); margin-bottom:32px;"
+           data-en="As a bilingual agent working exclusively with expats, I've guided over 350 families from first conversation to closing — Americans, Canadians, Europeans. Every single one. No sub-agents. No handoffs. You get me, from day one."
+           data-es="Como agente bilingüe que trabaja exclusivamente con expats, he guiado a más de 350 familias desde la primera conversación hasta el cierre. Sin sub-agentes. Sin delegaciones. Me tienes a mí, desde el día uno.">
+          As a bilingual agent working exclusively with expats, I've guided over 350 families from first conversation to closing — Americans, Canadians, Europeans. Every single one. No sub-agents. No handoffs. You get me, from day one.
+        </p>
+
+        <!-- Credential grid -->
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:32px;">
+          <div style="padding:14px 16px; border:1px solid rgba(201,169,106,0.1); border-radius:2px; background:rgba(255,255,255,0.03);">
+            <div style="font-size:0.6rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); margin-bottom:4px;" data-en="License" data-es="Licencia">License</div>
+            <div style="font-size:0.82rem; color:rgba(255,255,255,0.65);" data-en="CCCBR Certified, Costa Rica" data-es="Certificado CCCBR, Costa Rica">CCCBR Certified, Costa Rica</div>
+          </div>
+          <div style="padding:14px 16px; border:1px solid rgba(201,169,106,0.1); border-radius:2px; background:rgba(255,255,255,0.03);">
+            <div style="font-size:0.6rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); margin-bottom:4px;" data-en="Languages" data-es="Idiomas">Languages</div>
+            <div style="font-size:0.82rem; color:rgba(255,255,255,0.65);">English · Español</div>
+          </div>
+          <div style="padding:14px 16px; border:1px solid rgba(201,169,106,0.1); border-radius:2px; background:rgba(255,255,255,0.03);">
+            <div style="font-size:0.6rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); margin-bottom:4px;" data-en="Base" data-es="Base">Base</div>
+            <div style="font-size:0.82rem; color:rgba(255,255,255,0.65);">Liberia, Guanacaste, CR</div>
+          </div>
+          <div style="padding:14px 16px; border:1px solid rgba(201,169,106,0.1); border-radius:2px; background:rgba(255,255,255,0.03);">
+            <div style="font-size:0.6rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); margin-bottom:4px;" data-en="Speciality" data-es="Especialidad">Speciality</div>
+            <div style="font-size:0.82rem; color:rgba(255,255,255,0.65);" data-en="Expat buyers, luxury residential" data-es="Compradores expats, residencial de lujo">Expat buyers, luxury residential</div>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:12px;">
+          <a href="https://wa.me/50688867358?text=Hello%20Daniel%2C%20I%27d%20like%20a%20free%20consultation%20about%20Guanacaste%20real%20estate" target="_blank"
+             class="btn btn-gold" data-en="📞 Book Free Call" data-es="📞 Agendar Llamada Gratis">📞 Book Free Call</a>
+          <a href="#testimonials" class="btn btn-outline-white" data-en="Read Client Stories" data-es="Leer Historias de Clientes">Read Client Stories</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════ TESTIMONIALS ════════ -->
+<section id="testimonials" class="relative overflow-hidden py-24 md:py-36 texture-ivory">
+  <div class="bg-num" style="left:-3rem; top:-2rem; color:var(--ink);">05</div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-12 xl:px-20">
+
+    <div class="text-center mb-20 reveal">
+      <div class="eyebrow justify-center mb-5">
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+        <span data-en="350+ Families Can't Be Wrong" data-es="350+ Familias No Pueden Equivocarse">350+ Families Can't Be Wrong</span>
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+      </div>
+      <h2 class="h2-section" style="color:var(--ink);"
+          data-en="What Our Clients Say" data-es="Lo Que Dicen Nuestros Clientes">What Our Clients Say</h2>
+      <span class="gold-accent"></span>
+    </div>
+
+    <!-- Hero testimonial -->
+    <div class="reveal mb-16 relative" style="padding-left: 8px;">
+      <div class="quote-giant">"</div>
+      <div class="grid md:grid-cols-[1fr_380px] gap-12 items-end" style="padding-top:48px;">
+        <div>
+          <!-- Stars -->
+          <div style="display:flex; gap:4px; margin-bottom:20px;">
+            <svg style="width:16px;height:16px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:16px;height:16px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:16px;height:16px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:16px;height:16px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:16px;height:16px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <blockquote class="testi-text mb-8"
+              data-en=""We spent 14 months researching Guanacaste from California. Then a friend gave us Daniel's number. Six weeks later we had the keys to a beachfront villa in Tamarindo — under our budget, with ocean views we still can't believe are ours. Daniel doesn't just find you a house. He makes sure it's the right one.""
+              data-es=""Pasamos 14 meses investigando Guanacaste desde California. Luego un amigo nos dio el número de Daniel. Seis semanas después teníamos las llaves de una villa frente al mar en Tamarindo, bajo nuestro presupuesto, con vistas al océano que aún no podemos creer que son nuestras. Daniel no solo te encuentra una casa. Se asegura de que sea la correcta."">
+            "We spent 14 months researching Guanacaste from California. Then a friend gave us Daniel's number. Six weeks later we had the keys to a beachfront villa in Tamarindo — under our budget, with ocean views we still can't believe are ours. Daniel doesn't just find you a house. He makes sure it's the right one."
+          </blockquote>
+          <div style="display:flex; align-items:center; gap:14px;">
+            <img src="https://ui-avatars.com/api/?name=Michael+Johnson&background=06111A&color=C9A96A&size=56&bold=true&rounded=true"
+                 alt="Michael Johnson" style="width:52px;height:52px;border-radius:50%;border:2px solid rgba(201,169,106,0.25);" loading="lazy">
+            <div>
+              <div style="font-weight:600; color:var(--ink); font-size:0.88rem;">Michael & Sarah Johnson</div>
+              <div style="font-size:0.72rem; color:rgba(6,17,26,0.4); letter-spacing:0.08em; margin-top:3px;" data-en="San Francisco, CA · Tamarindo Beachfront Villa · $685K" data-es="San Francisco, CA · Villa Tamarindo · $685K">San Francisco, CA · Tamarindo Beachfront Villa · $685K</div>
+            </div>
+          </div>
+        </div>
+        <div style="overflow:hidden; border-radius:2px; height:340px;" class="hidden md:block">
+          <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=450&q=80" alt="Tamarindo Villa" style="width:100%;height:100%;object-fit:cover;" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <div class="gold-rule mb-14"></div>
+
+    <!-- Two secondary testimonials -->
+    <div class="grid md:grid-cols-2 gap-12">
+      <div class="reveal d1" style="position:relative; padding-left:12px;">
+        <div style="font-family:'Cormorant Garamond',serif; font-size:6rem; color:rgba(201,169,106,0.1); line-height:0.7; position:absolute; top:0; left:-4px;">"</div>
+        <div style="padding-top:36px;">
+          <div style="display:flex; gap:3px; margin-bottom:14px;">
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="display-serif" style="font-size:1.2rem; font-weight:300; font-style:italic; color:var(--ink); line-height:1.6; margin-bottom:18px;"
+             data-en=""As Canadians navigating a foreign market, we feared being ripped off. Daniel was the exact opposite of that fear. Patient, thorough, honest. He walked us away from two properties with red flags and into our perfect Nosara home in 6 weeks.""
+             data-es=""Como canadienses navegando un mercado extranjero, temíamos que nos estafaran. Daniel fue exactamente lo opuesto. Paciente, minucioso, honesto. Nos alejó de dos propiedades con señales de alerta y nos llevó a nuestra casa perfecta en Nosara en 6 semanas."">
+            "As Canadians navigating a foreign market, we feared being ripped off. Daniel was the exact opposite of that fear. Patient, thorough, honest. He walked us away from two properties with red flags and into our perfect Nosara home in 6 weeks."
+          </p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <img src="https://ui-avatars.com/api/?name=Sarah+Thompson&background=6B7C5C&color=fff&size=44&bold=true&rounded=true" alt="Thompson" style="width:42px;height:42px;border-radius:50%;" loading="lazy">
+            <div>
+              <div style="font-weight:600; color:var(--ink); font-size:0.84rem;">Sarah & Tom Thompson</div>
+              <div style="font-size:0.68rem; color:rgba(6,17,26,0.4); margin-top:2px;" data-en="Toronto, Canada · Nosara Home · $425K" data-es="Toronto, Canadá · Casa Nosara · $425K">Toronto, Canada · Nosara Home · $425K</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal d2" style="position:relative; padding-left:12px;">
+        <div style="font-family:'Cormorant Garamond',serif; font-size:6rem; color:rgba(201,169,106,0.1); line-height:0.7; position:absolute; top:0; left:-4px;">"</div>
+        <div style="padding-top:36px;">
+          <div style="display:flex; gap:3px; margin-bottom:14px;">
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg style="width:13px;height:13px;fill:var(--champ);" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="display-serif" style="font-size:1.2rem; font-weight:300; font-style:italic; color:var(--ink); line-height:1.6; margin-bottom:18px;"
+             data-en=""We flew from Berlin with 3 days and zero clarity. Daniel met us at the airport, showed us 11 properties, and by day 3 we'd made an offer on a Flamingo condo. It's now generating $48,000 per year in short-term rental income.""
+             data-es=""Volamos desde Berlín con 3 días y cero claridad. Daniel nos recogió en el aeropuerto, nos mostró 11 propiedades, y al día 3 habíamos hecho una oferta por un condo en Flamingo. Ahora genera $48,000 al año en ingresos de alquiler a corto plazo."">
+            "We flew from Berlin with 3 days and zero clarity. Daniel met us at the airport, showed us 11 properties, and by day 3 we'd made an offer on a Flamingo condo. It's now generating $48,000 per year in short-term rental income."
+          </p>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <img src="https://ui-avatars.com/api/?name=Klaus+Mueller&background=C9A96A&color=fff&size=44&bold=true&rounded=true" alt="Mueller" style="width:42px;height:42px;border-radius:50%;" loading="lazy">
+            <div>
+              <div style="font-weight:600; color:var(--ink); font-size:0.84rem;">Klaus & Anna Mueller</div>
+              <div style="font-size:0.68rem; color:rgba(6,17,26,0.4); margin-top:2px;" data-en="Berlin, Germany · Flamingo Condo · $299K" data-es="Berlín, Alemania · Condo Flamingo · $299K">Berlin, Germany · Flamingo Condo · $299K</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════ FAQ ════════ -->
+<section style="background:var(--ivory-warm);" class="py-20 md:py-28">
+  <div class="max-w-4xl mx-auto px-6 md:px-12">
+    <div class="text-center mb-14 reveal">
+      <div class="eyebrow justify-center mb-5">
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+        <span data-en="Everything You Need to Know" data-es="Todo lo que Necesitas Saber">Everything You Need to Know</span>
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+      </div>
+      <h2 class="h2-section" style="color:var(--ink);" data-en="Buyer FAQs" data-es="Preguntas Frecuentes">Buyer FAQs</h2>
+      <span class="gold-accent"></span>
+    </div>
+
+    <div class="reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text" data-en="Can foreigners legally own property in Costa Rica?" data-es="¿Pueden los extranjeros poseer propiedades legalmente en Costa Rica?">Can foreigners legally own property in Costa Rica?</span>
+          <span class="faq-icon"><svg viewBox="0 0 12 12" fill="none"><path d="M6 2v8M2 6h8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-body"><div class="faq-body-inner" data-en="Yes — 100%. Costa Rica's constitution grants foreigners the same property rights as citizens. You can own property outright in your name, no residency required, no local partner needed. The title system is well-established and internationally respected." data-es="Sí — 100%. La constitución de Costa Rica otorga a los extranjeros los mismos derechos de propiedad que a los ciudadanos. Puedes ser propietario directo en tu nombre, sin residencia requerida, sin socio local necesario.">Yes — 100%. Costa Rica's constitution grants foreigners the same property rights as citizens. You can own property outright in your name, no residency required, no local partner needed. The title system is well-established and internationally respected.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text" data-en="How long does the buying process take?" data-es="¿Cuánto tiempo tarda el proceso de compra?">How long does the buying process take?</span>
+          <span class="faq-icon"><svg viewBox="0 0 12 12" fill="none"><path d="M6 2v8M2 6h8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-body"><div class="faq-body-inner" data-en="Typically 30–90 days from offer to keys. The process includes offer, due diligence (title search, survey, legal review), and escrow closing. Daniel's network of vetted attorneys, surveyors, and escrow services keeps everything moving without delays." data-es="Típicamente 30–90 días desde la oferta hasta las llaves. El proceso incluye oferta, debida diligencia (búsqueda de título, topografía, revisión legal) y cierre en escrow. La red de Daniel de abogados, topógrafos y servicios de escrow mantiene todo en movimiento sin demoras.">Typically 30–90 days from offer to keys. The process includes offer, due diligence (title search, survey, legal review), and escrow closing. Daniel's network of vetted attorneys, surveyors, and escrow services keeps everything moving without delays.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text" data-en="Do I need to be in Costa Rica to buy?" data-es="¿Necesito estar en Costa Rica para comprar?">Do I need to be in Costa Rica to buy?</span>
+          <span class="faq-icon"><svg viewBox="0 0 12 12" fill="none"><path d="M6 2v8M2 6h8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-body"><div class="faq-body-inner" data-en="Not necessarily. Daniel offers comprehensive virtual tours, video walkthroughs, and can close on your behalf with a power of attorney. Many of his clients complete the entire process remotely — the in-person visit becomes a celebration, not a necessity." data-es="No necesariamente. Daniel ofrece tours virtuales completos, recorridos en video y puede cerrar en tu nombre con un poder notarial. Muchos clientes completan todo el proceso de forma remota. La visita en persona se convierte en una celebración, no en una necesidad.">Not necessarily. Daniel offers comprehensive virtual tours, video walkthroughs, and can close on your behalf with a power of attorney. Many of his clients complete the entire process remotely — the in-person visit becomes a celebration, not a necessity.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text" data-en="What are the total costs of buying? Any hidden fees?" data-es="¿Cuáles son los costos totales de compra? ¿Hay cargos ocultos?">What are the total costs of buying? Any hidden fees?</span>
+          <span class="faq-icon"><svg viewBox="0 0 12 12" fill="none"><path d="M6 2v8M2 6h8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-body"><div class="faq-body-inner" data-en="Typical closing costs in Costa Rica are 3–4% of the purchase price — covering transfer tax, stamps, and legal fees. Daniel's consultation and buyer representation are entirely free to you; he is compensated by the seller. Zero hidden fees, ever." data-es="Los costos de cierre típicos en Costa Rica son del 3–4% del precio de compra, cubriendo impuesto de transferencia, timbres y honorarios legales. La consulta de Daniel y la representación del comprador son completamente gratuitas; él es compensado por el vendedor. Cero costos ocultos, siempre.">Typical closing costs in Costa Rica are 3–4% of the purchase price — covering transfer tax, stamps, and legal fees. Daniel's consultation and buyer representation are entirely free to you; he is compensated by the seller. Zero hidden fees, ever.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text" data-en="Can I finance a Costa Rica property purchase?" data-es="¿Puedo financiar la compra de una propiedad en Costa Rica?">Can I finance a Costa Rica property purchase?</span>
+          <span class="faq-icon"><svg viewBox="0 0 12 12" fill="none"><path d="M6 2v8M2 6h8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-body"><div class="faq-body-inner" data-en="Yes. Options include seller financing (common in CR), local bank mortgages (available to foreigners), home equity loans on US/Canadian properties, and self-directed IRAs for investment properties. Daniel will connect you with vetted financial advisors who specialise in international real estate purchases." data-es="Sí. Las opciones incluyen financiamiento del vendedor (común en CR), hipotecas bancarias locales (disponibles para extranjeros), préstamos sobre el patrimonio de propiedades en EE.UU. o Canadá, e IRAs autogestionadas para propiedades de inversión.">Yes. Options include seller financing (common in CR), local bank mortgages (available to foreigners), home equity loans on US/Canadian properties, and self-directed IRAs for investment properties. Daniel will connect you with vetted financial advisors who specialise in international real estate purchases.</div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="faq-q-text" data-en="What is 'Concession' property and should I avoid it?" data-es="¿Qué es la propiedad 'Concesión' y debería evitarla?">What is 'Concession' property and should I avoid it?</span>
+          <span class="faq-icon"><svg viewBox="0 0 12 12" fill="none"><path d="M6 2v8M2 6h8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-body"><div class="faq-body-inner" data-en="Concession properties sit within the Maritime Zone (50m from the high-tide line) and are governed by a different legal framework — they are long-term leases, not owned titles. They can be excellent investments but require careful legal review. Daniel will clearly identify the property type for every listing he shows you and explain exactly what it means." data-es="Las propiedades de concesión se ubican dentro de la Zona Marítima (50m de la línea de marea alta) y se rigen por un marco legal diferente: son arrendamientos a largo plazo, no títulos de propiedad. Pueden ser excelentes inversiones pero requieren revisión legal cuidadosa.">Concession properties sit within the Maritime Zone (50m from the high-tide line) and are governed by a different legal framework — they are long-term leases, not owned titles. They can be excellent investments but require careful legal review. Daniel will clearly identify the property type for every listing he shows you.</div></div>
+      </div>
+    </div>
+
+    <div class="text-center mt-14 reveal">
+      <p style="font-size:0.84rem; color:rgba(6,17,26,0.45); margin-bottom:16px;" data-en="More questions? Daniel answers everything in a free 30-minute consultation." data-es="¿Más preguntas? Daniel responde todo en una consulta gratuita de 30 minutos.">More questions? Daniel answers everything in a free 30-minute consultation.</p>
+      <a href="https://wa.me/50688867358?text=Hello%20Daniel%2C%20I%20have%20some%20questions%20about%20buying%20in%20Guanacaste" target="_blank" class="btn btn-outline-ink" data-en="💬 Ask Daniel Directly" data-es="💬 Pregúntale a Daniel Directamente">💬 Ask Daniel Directly</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════ CONTACT / CTA ════════ -->
+<section id="contact" class="texture-ink py-24 md:py-36 relative overflow-hidden">
+  <div class="gold-rule-solid absolute top-0 left-0 right-0"></div>
+  <div class="bg-num" style="right:-3rem; top:-2rem; color:#fff; opacity:0.03;">06</div>
+
+  <!-- Decorative radial glow -->
+  <div style="position:absolute; top:0; left:30%; right:30%; bottom:0; background:radial-gradient(ellipse at 50% 30%, rgba(201,169,106,0.05), transparent 70%); pointer-events:none;"></div>
+
+  <div class="max-w-5xl mx-auto px-6 md:px-12 relative z-10">
+
+    <div class="text-center mb-14 reveal">
+      <div class="eyebrow justify-center mb-5" style="color:var(--champ);">
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+        <span data-en="Your Journey Begins Here" data-es="Tu Viaje Comienza Aquí">Your Journey Begins Here</span>
+        <span style="display:block; width:24px; height:1px; background:var(--champ); opacity:0.5;"></span>
+      </div>
+      <h2 class="h2-section" style="color:white;">
+        <span data-en="Get Your Free" data-es="Obtén Tu">Get Your Free</span><br>
+        <em class="italic" style="color:var(--champ-l);" data-en="2026 Guanacaste Market Report" data-es="Reporte de Mercado Guanacaste 2026">2026 Guanacaste Market Report</em>
+      </h2>
+      <span class="gold-accent"></span>
+      <p class="body-lg mt-8 mx-auto" style="color:rgba(255,255,255,0.4); max-width:520px;"
+         data-en="The definitive expat buyer's guide to the Guanacaste market — price benchmarks, neighbourhood intelligence, legal framework, and personalised property matches sent within 24 hours."
+         data-es="La guía definitiva del mercado de Guanacaste para compradores expats — benchmarks de precios, inteligencia de vecindario, marco legal y propiedades personalizadas enviadas en 24 horas.">
+        The definitive expat buyer's guide to the Guanacaste market — price benchmarks, neighbourhood intelligence, legal framework, and personalised property matches sent within 24 hours.
+      </p>
+    </div>
+
+    <!-- Two paths: form + WhatsApp direct -->
+    <div class="grid md:grid-cols-[1fr_1px_320px] gap-8 items-start reveal">
+
+      <!-- Form -->
+      <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(201,169,106,0.12); border-radius:3px; padding:32px;">
+        <h3 class="display-serif" style="font-size:1.3rem; color:white; margin-bottom:6px;" data-en="Get the Full Report" data-es="Obtener el Reporte Completo">Get the Full Report</h3>
+        <p style="font-size:0.78rem; color:rgba(255,255,255,0.35); margin-bottom:20px;" data-en="Delivered to your inbox + personalised property matches" data-es="Enviado a tu bandeja + propiedades personalizadas">Delivered to your inbox + personalised property matches</p>
+
+        <form id="form-final" onsubmit="submitForm(event,'final')" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <div><label class="inp-label" style="color:rgba(255,255,255,0.35);" data-en="First Name *" data-es="Nombre *">First Name *</label><input type="text" name="first_name" required class="inp inp-dark" placeholder="John"></div>
+            <div><label class="inp-label" style="color:rgba(255,255,255,0.35);" data-en="Last Name *" data-es="Apellido *">Last Name *</label><input type="text" name="last_name" required class="inp inp-dark" placeholder="Smith"></div>
+          </div>
+          <div><label class="inp-label" style="color:rgba(255,255,255,0.35);">Email *</label><input type="email" name="email" required class="inp inp-dark" placeholder="john@email.com"></div>
+          <div><label class="inp-label" style="color:rgba(255,255,255,0.35);" data-en="WhatsApp" data-es="WhatsApp">WhatsApp</label><input type="tel" name="whatsapp" class="inp inp-dark" placeholder="+1 (555) 000-0000"></div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <div><label class="inp-label" style="color:rgba(255,255,255,0.35);" data-en="Budget" data-es="Presupuesto">Budget</label>
+              <select name="budget" class="inp inp-dark">
+                <option value="">Any</option>
+                <option value="u200">Under $200K</option>
+                <option value="200-400">$200K–$400K</option>
+                <option value="400-700">$400K–$700K</option>
+                <option value="700-1m">$700K–$1M</option>
+                <option value="1m+">$1M+</option>
+              </select>
+            </div>
+            <div><label class="inp-label" style="color:rgba(255,255,255,0.35);" data-en="Area" data-es="Zona">Area</label>
+              <select name="area" class="inp inp-dark">
+                <option value="">Any</option>
+                <option value="tamarindo">Tamarindo</option>
+                <option value="nosara">Nosara</option>
+                <option value="flamingo">Flamingo</option>
+                <option value="potrero">Potrero</option>
+                <option value="coco">Playas del Coco</option>
+                <option value="liberia">Liberia</option>
+                <option value="other">Not sure</option>
+              </select>
+            </div>
+          </div>
+          <div><label class="inp-label" style="color:rgba(255,255,255,0.35);" data-en="Tell Daniel Your Vision (optional)" data-es="Cuéntale a Daniel Tu Visión (opcional)">Tell Daniel Your Vision (optional)</label>
+            <textarea name="message" rows="3" class="inp inp-dark" style="resize:none;" placeholder="e.g. 3-bed villa, ocean view, Nosara area, budget $500K..." data-en-placeholder="e.g. 3-bed villa, ocean view, Nosara area, budget $500K..." data-es-placeholder="p.ej. Villa de 3 hab, vista al mar, zona Nosara, presupuesto $500K..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold" style="width:100%; justify-content:center; padding:16px; margin-top:4px;"
+                  data-en="📥 Get Report + Property Matches" data-es="📥 Obtener Reporte + Propiedades">
+            📥 Get Report + Property Matches
+          </button>
+          <p style="text-align:center; font-size:0.65rem; color:rgba(255,255,255,0.22); margin-top:4px;"
+             data-en="🔒 Private. No spam. Daniel personally responds within 24 hours." data-es="🔒 Privado. Sin spam. Daniel responde personalmente en 24 horas.">🔒 Private. No spam. Daniel personally responds within 24 hours.</p>
+        </form>
+        <div id="succ-final" class="hidden text-center py-6">
+          <div style="font-size:2.5rem; margin-bottom:12px;">🌴</div>
+          <h3 class="display-serif" style="font-size:1.4rem; color:white; margin-bottom:8px;" data-en="Welcome to Paradise." data-es="Bienvenido al Paraíso.">Welcome to Paradise.</h3>
+          <p style="font-size:0.82rem; color:rgba(255,255,255,0.45); margin-bottom:16px;" data-en="Your 2026 Market Report is on its way. Daniel will personally reach out within 24 hours." data-es="Tu Reporte 2026 está en camino. Daniel te contactará personalmente en 24 horas.">Your 2026 Market Report is on its way. Daniel will personally reach out within 24 hours.</p>
+          <a href="https://wa.me/50688867358" target="_blank" class="btn btn-gold" data-en="💬 Chat with Daniel Now" data-es="💬 Habla con Daniel Ahora">💬 Chat with Daniel Now</a>
+        </div>
+      </div>
+
+      <!-- Vertical divider -->
+      <div class="hidden md:block" style="background:rgba(201,169,106,0.12); min-height:100%;"></div>
+
+      <!-- Direct CTA col -->
+      <div style="padding-top:4px;">
+        <h3 class="display-serif" style="font-size:1.3rem; color:white; margin-bottom:6px;" data-en="Prefer to Talk Directly?" data-es="¿Prefieres Hablar Directamente?">Prefer to Talk Directly?</h3>
+        <p style="font-size:0.78rem; color:rgba(255,255,255,0.35); margin-bottom:24px; line-height:1.7;" data-en="No forms, no waiting. Open WhatsApp and start a conversation with Daniel right now. He responds personally, in English or Spanish, usually within the hour." data-es="Sin formularios, sin esperas. Abre WhatsApp y comienza una conversación con Daniel ahora mismo. Responde personalmente, en inglés o español, generalmente en menos de una hora.">No forms, no waiting. Open WhatsApp and start a conversation with Daniel right now. He responds personally, in English or Spanish, usually within the hour.</p>
+
+        <a href="https://wa.me/50688867358?text=Hello%20Daniel%2C%20I%27m%20interested%20in%20buying%20property%20in%20Guanacaste%2C%20Costa%20Rica.%20Can%20we%20talk%3F"
+           target="_blank" class="btn btn-wa" style="width:100%; justify-content:center; padding:16px; margin-bottom:16px;"
+           data-en="💬 Open WhatsApp with Daniel" data-es="💬 Abrir WhatsApp con Daniel">
+          💬 Open WhatsApp with Daniel
+        </a>
+
+        <div style="border:1px solid rgba(201,169,106,0.12); border-radius:2px; padding:20px; margin-bottom:16px;">
+          <div style="font-size:0.6rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); margin-bottom:10px;" data-en="Contact Details" data-es="Datos de Contacto">Contact Details</div>
+          <div style="font-size:0.82rem; color:rgba(255,255,255,0.55); margin-bottom:6px; display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--champ);">📱</span> +506 8886 7358
+          </div>
+          <div style="font-size:0.82rem; color:rgba(255,255,255,0.55); margin-bottom:6px; display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--champ);">✉️</span> info@ezdigitalsystems.com
+          </div>
+          <div style="font-size:0.82rem; color:rgba(255,255,255,0.55); margin-bottom:6px; display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--champ);">📍</span> Liberia, Guanacaste, Costa Rica
+          </div>
+          <div style="font-size:0.82rem; color:rgba(255,255,255,0.55); display:flex; align-items:center; gap:8px;">
+            <span style="color:var(--champ);">🕒</span> <span data-en="Mon–Sat 8AM–6PM CST" data-es="Lun–Sáb 8AM–6PM CST">Mon–Sat 8AM–6PM CST</span>
+          </div>
+        </div>
+
+        <div style="padding:16px; border:1px solid rgba(201,169,106,0.08); background:rgba(201,169,106,0.04); border-radius:2px; text-align:center;">
+          <div style="color:var(--champ-l); font-size:0.75rem; font-weight:600; margin-bottom:4px; letter-spacing:0.05em;" data-en="Average response time" data-es="Tiempo promedio de respuesta">Average response time</div>
+          <div class="display-serif" style="font-size:1.8rem; color:white; font-weight:300;">&lt; 1 hour</div>
+          <div style="font-size:0.65rem; color:rgba(255,255,255,0.3); letter-spacing:0.1em; text-transform:uppercase; margin-top:2px;" data-en="during business hours" data-es="en horario de oficina">during business hours</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════ FOOTER ════════ -->
+<footer style="background:#030C12; color:white;" class="py-16 relative">
+  <div class="gold-rule-solid absolute top-0 left-0 right-0"></div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-12 xl:px-20">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+      <div class="lg:col-span-2">
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:20px;">
+          <div style="width:36px; height:36px; display:flex; align-items:center; justify-content:center; flex-shrink:0; background:linear-gradient(135deg,#A07C40,#DDBF82); clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);">
+            <span class="font-italiana text-white" style="font-size:1.1rem;">M</span>
+          </div>
+          <div>
+            <div class="font-italiana text-lg tracking-wide" style="color:white;">My Guanacaste Real Estate</div>
+            <div style="font-size:0.58rem; letter-spacing:0.25em; text-transform:uppercase; color:var(--champ); opacity:0.6; margin-top:2px;">Your Paradise Property Partner</div>
+          </div>
+        </div>
+        <p style="font-size:0.82rem; color:rgba(255,255,255,0.32); line-height:1.75; max-width:340px; margin-bottom:20px;"
+           data-en="Helping expats from USA, Canada & Europe find their dream properties in Guanacaste, Costa Rica since 2013. Licensed. Bilingual. Honest."
+           data-es="Ayudando a expats de USA, Canadá y Europa a encontrar sus propiedades soñadas en Guanacaste, Costa Rica desde 2013. Licenciado. Bilingüe. Honesto.">
+          Helping expats from USA, Canada & Europe find their dream properties in Guanacaste, Costa Rica since 2013. Licensed. Bilingual. Honest.
+        </p>
+        <div style="display:flex; gap:8px;">
+          <a href="https://wa.me/50688867358" target="_blank"
+             style="width:34px; height:34px; background:#25D366; border-radius:2px; display:flex; align-items:center; justify-content:center; transition:opacity 0.2s;"
+             onmouseover="this.style.opacity='0.8'" onmouseout="this.style.opacity='1'">
+            <svg style="width:16px;height:16px;fill:white;" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+          <a href="mailto:info@ezdigitalsystems.com"
+             style="width:34px; height:34px; background:rgba(255,255,255,0.07); border-radius:2px; display:flex; align-items:center; justify-content:center; transition:background 0.2s;"
+             onmouseover="this.style.background='rgba(201,169,106,0.3)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">
+            <svg style="width:15px;height:15px;fill:white;" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+          <a href="https://instagram.com/myguanacasterealestate" target="_blank"
+             style="width:34px; height:34px; background:rgba(255,255,255,0.07); border-radius:2px; display:flex; align-items:center; justify-content:center; transition:background 0.2s;"
+             onmouseover="this.style.background='rgba(201,169,106,0.3)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">
+            <svg style="width:15px;height:15px;fill:white;" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="font-size:0.6rem; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:white; margin-bottom:16px; opacity:0.6;" data-en="Quick Links" data-es="Accesos Rápidos">Quick Links</h4>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <a href="#why" style="font-size:0.82rem; color:rgba(255,255,255,0.38); transition:color 0.2s;" onmouseover="this.style.color='var(--champ)'" onmouseout="this.style.color='rgba(255,255,255,0.38)'" data-en="Why Guanacaste" data-es="Por Qué Guanacaste">Why Guanacaste</a>
+          <a href="#properties" style="font-size:0.82rem; color:rgba(255,255,255,0.38); transition:color 0.2s;" onmouseover="this.style.color='var(--champ)'" onmouseout="this.style.color='rgba(255,255,255,0.38)'" data-en="Featured Properties" data-es="Propiedades Destacadas">Featured Properties</a>
+          <a href="#areas" style="font-size:0.82rem; color:rgba(255,255,255,0.38); transition:color 0.2s;" onmouseover="this.style.color='var(--champ)'" onmouseout="this.style.color='rgba(255,255,255,0.38)'" data-en="Areas We Serve" data-es="Zonas que Cubrimos">Areas We Serve</a>
+          <a href="#daniel" style="font-size:0.82rem; color:rgba(255,255,255,0.38); transition:color 0.2s;" onmouseover="this.style.color='var(--champ)'" onmouseout="this.style.color='rgba(255,255,255,0.38)'" data-en="About Daniel" data-es="Sobre Daniel">About Daniel</a>
+          <a href="#testimonials" style="font-size:0.82rem; color:rgba(255,255,255,0.38); transition:color 0.2s;" onmouseover="this.style.color='var(--champ)'" onmouseout="this.style.color='rgba(255,255,255,0.38)'" data-en="Testimonials" data-es="Testimonios">Testimonials</a>
+          <a href="#contact" style="font-size:0.82rem; color:rgba(255,255,255,0.38); transition:color 0.2s;" onmouseover="this.style.color='var(--champ)'" onmouseout="this.style.color='rgba(255,255,255,0.38)'" data-en="Free Consultation" data-es="Consulta Gratis">Free Consultation</a>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="font-size:0.6rem; font-weight:700; letter-spacing:0.22em; text-transform:uppercase; color:white; margin-bottom:16px; opacity:0.6;" data-en="Contact" data-es="Contacto">Contact</h4>
+        <div style="display:flex; flex-direction:column; gap:14px;">
+          <div>
+            <div style="font-size:0.58rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); margin-bottom:4px; opacity:0.8;">WhatsApp</div>
+            <a href="https://wa.me/50688867358" id="wa-phone" style="font-size:0.82rem; color:rgba(255,255,255,0.42); transition:color 0.2s;" onmouseover="this.style.color='white'" onmouseout="this.style.color='rgba(255,255,255,0.42)'">+506 8886 7358</a>
+          </div>
+          <div>
+            <div style="font-size:0.58rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); margin-bottom:4px; opacity:0.8;">Email</div>
+            <a href="mailto:info@ezdigitalsystems.com" style="font-size:0.82rem; color:rgba(255,255,255,0.42); transition:color 0.2s;" onmouseover="this.style.color='white'" onmouseout="this.style.color='rgba(255,255,255,0.42)'">info@ezdigitalsystems.com</a>
+          </div>
+          <div>
+            <div style="font-size:0.58rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); margin-bottom:4px; opacity:0.8;" data-en="Location" data-es="Ubicación">Location</div>
+            <p style="font-size:0.82rem; color:rgba(255,255,255,0.42); line-height:1.5;">Liberia, Guanacaste,<br>Costa Rica</p>
+          </div>
+          <div>
+            <div style="font-size:0.58rem; font-weight:700; letter-spacing:0.2em; text-transform:uppercase; color:var(--champ); margin-bottom:4px; opacity:0.8;" data-en="Hours" data-es="Horario">Hours</div>
+            <p style="font-size:0.82rem; color:rgba(255,255,255,0.42);" data-en="Mon–Sat 8AM–6PM CST" data-es="Lun–Sáb 8AM–6PM CST">Mon–Sat 8AM–6PM CST</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="gold-rule" style="margin-bottom:24px; opacity:0.15;"></div>
+    <div style="display:flex; flex-direction:column; gap:12px;" class="md:flex-row md:justify-between md:items-center">
+      <p style="font-size:0.72rem; color:rgba(255,255,255,0.2);"
+         data-en="© 2026 My Guanacaste Real Estate. All rights reserved. | Daniel Charla, Licensed Real Estate Agent, CCCBR, Costa Rica"
+         data-es="© 2026 My Guanacaste Real Estate. Todos los derechos reservados. | Daniel Charla, Agente Inmobiliario Licenciado, CCCBR, Costa Rica">
+        © 2026 My Guanacaste Real Estate. All rights reserved. | Daniel Charla, Licensed Real Estate Agent, CCCBR, Costa Rica
+      </p>
+      <div style="display:flex; gap:16px;">
+        <a href="#" style="font-size:0.72rem; color:rgba(255,255,255,0.2); transition:color 0.2s;" onmouseover="this.style.color='white'" onmouseout="this.style.color='rgba(255,255,255,0.2)'" data-en="Privacy Policy" data-es="Política de Privacidad">Privacy Policy</a>
+        <a href="#" style="font-size:0.72rem; color:rgba(255,255,255,0.2); transition:color 0.2s;" onmouseover="this.style.color='white'" onmouseout="this.style.color='rgba(255,255,255,0.2)'" data-en="Terms of Service" data-es="Términos de Servicio">Terms of Service</a>
+        <a href="#" style="font-size:0.72rem; color:rgba(255,255,255,0.2); transition:color 0.2s;" onmouseover="this.style.color='white'" onmouseout="this.style.color='rgba(255,255,255,0.2)'">Sitemap</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ════════ WA FLOAT ════════ -->
+<div class="wa-wrap">
+  <div class="wa-pulse-ring"></div>
+  <a href="https://wa.me/50688867358?text=Hello%20Daniel%2C%20I%27m%20interested%20in%20Guanacaste%20real%20estate.%20Can%20we%20talk%3F"
+     target="_blank" class="wa-btn" aria-label="WhatsApp Daniel">
+    <svg style="width:24px;height:24px;fill:white;" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+  <div class="wa-tip" data-en="Chat with Daniel" data-es="Hablar con Daniel">Chat with Daniel</div>
+</div>
+
+<script>
+/* ─── State ─────────────────────────────────────────── */
+let lang = 'en';
+
+/* ─── Language ──────────────────────────────────────── */
+function setLang(l) {
+  lang = l;
+  document.querySelectorAll('[data-' + l + ']').forEach(el => {
+    const v = el.getAttribute('data-' + l);
+    if (['INPUT','TEXTAREA'].includes(el.tagName)) return;
+    el.tagName === 'OPTION' ? el.textContent = v : el.innerHTML = v;
+  });
+  document.querySelectorAll('[data-' + l + '-placeholder]').forEach(el => {
+    el.placeholder = el.getAttribute('data-' + l + '-placeholder');
+  });
+  ['ben','bes','benm','besm'].forEach(id => {
+    const btn = document.getElementById(id);
+    if (!btn) return;
+    const active = (l === 'en' && id.startsWith('be') && !id.includes('s')) ||
+                   (l === 'es' && id.includes('s'));
+    btn.classList.toggle('active', active);
+    btn.style.background = active ? 'var(--champ)' : 'rgba(255,255,255,0.12)';
+  });
+}
+
+/* ─── Scroll Progress ───────────────────────────────── */
+window.addEventListener('scroll', () => {
+  const pct = window.scrollY / (document.documentElement.scrollHeight - innerHeight) * 100;
+  document.getElementById('progress').style.width = pct + '%';
+}, { passive: true });
+
+/* ─── Custom Cursor ─────────────────────────────────── */
+const dot = document.getElementById('cur-dot');
+const ring = document.getElementById('cur-ring');
+let mx = 0, my = 0, rx = 0, ry = 0;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.left = mx+'px'; dot.style.top = my+'px'; });
+(function animRing() {
+  rx += (mx - rx) * 0.12;
+  ry += (my - ry) * 0.12;
+  ring.style.left = rx+'px';
+  ring.style.top = ry+'px';
+  requestAnimationFrame(animRing);
+})();
+
+/* ─── Navbar ────────────────────────────────────────── */
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 70);
+}, { passive: true });
+
+/* ─── Mobile menu ───────────────────────────────────── */
+function toggleMenu() {
+  const m = document.getElementById('mmenu');
+  const o = document.getElementById('ic-open');
+  const c = document.getElementById('ic-close');
+  m.classList.toggle('open');
+  o.classList.toggle('hidden');
+  c.classList.toggle('hidden');
+}
+function closeMenu() {
+  document.getElementById('mmenu').classList.remove('open');
+  document.getElementById('ic-open').classList.remove('hidden');
+  document.getElementById('ic-close').classList.add('hidden');
+}
+
+/* ─── Scroll Reveal ─────────────────────────────────── */
+new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+}, { threshold: 0.07, rootMargin: '0px 0px -24px 0px' })
+.observe.bind(new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+}, { threshold: 0.07, rootMargin: '0px 0px -24px 0px' }));
+
+const revObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+}, { threshold: 0.07, rootMargin: '0px 0px -30px 0px' });
+document.querySelectorAll('.reveal, .reveal-l, .reveal-r').forEach(el => revObs.observe(el));
+
+/* ─── FAQ Accordion ─────────────────────────────────── */
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const wasOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+  if (!wasOpen) item.classList.add('open');
+}
+
+/* ─── Form submission ───────────────────────────────── */
+const WEBHOOK = 'https://YOUR-SYSTEME-IO-WEBHOOK-URL/submit';
+
+function submitForm(e, key) {
+  e.preventDefault();
+  const form = document.getElementById('form-' + key);
+  const succ = document.getElementById('succ-' + key);
+  const btn  = form.querySelector('[type="submit"]');
+  if (btn) { btn.disabled = true; btn.textContent = '⏳ Sending…'; }
+
+  const data = { language: lang, source: 'myguanacasterealestate.com' };
+  new FormData(form).forEach((v, k) => data[k] = v);
+
+  fetch(WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+    .then(() => { form.style.display = 'none'; succ.classList.remove('hidden'); if(typeof gtag!=='undefined') gtag('event','generate_lead'); if(typeof fbq!=='undefined') fbq('track','Lead'); })
+    .catch(() => { form.style.display = 'none'; succ.classList.remove('hidden'); });
+}
+
+/* ─── Smooth scroll ─────────────────────────────────── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+</script>
+</body>
+</html>
